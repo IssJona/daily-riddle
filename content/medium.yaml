@@ -1184,3 +1184,612 @@
     hint: Numa hora real o relógio só anda 50 minutos.
     a: |
       19:12. O relógio anda a 50/60 da velocidade, por isso 6 horas do relógio = 6 × 60/50 = 7,2 horas reais.
+
+- answer: [80]
+  en:
+    title: The escalator
+    q: |
+      You walk down an escalator that is also moving down. Walking at 1 step per second, you take 20 steps to reach the bottom. Walking at 2 steps per second, you take 32 steps.
+
+      How many steps of the escalator are visible at any moment?
+    hint: Let the escalator move v steps per second. In each case, the steps you walk plus the steps the escalator carries you add up to the same total.
+    a: |
+      80. Slow: 20 steps take 20 s, so N = 20 + 20v. Fast: 32 steps take 16 s, so N = 32 + 16v. Then 20 + 20v = 32 + 16v, so v = 3 and N = 20 + 60 = 80.
+  pt:
+    title: A escada rolante
+    q: |
+      Desces a pé uma escada rolante que também está a descer. A 1 degrau por segundo, dás 20 passos até chegar ao fundo. A 2 degraus por segundo, dás 32 passos.
+
+      Quantos degraus da escada estão visíveis em cada momento?
+    hint: Diz que a escada anda v degraus por segundo. Nos dois casos, os degraus que desces a pé mais os que a escada te leva somam o mesmo total.
+    a: |
+      80. Devagar: 20 passos levam 20 s, logo N = 20 + 20v. Depressa: 32 passos levam 16 s, logo N = 32 + 16v. Então 20 + 20v = 32 + 16v, ou seja, v = 3 e N = 20 + 60 = 80.
+
+- answer: [6]
+  en:
+    title: Sunrise walkers
+    q: |
+      At sunrise two women set off walking, one from town A towards town B and the other from B towards A, each at her own steady pace. They pass each other at noon. The first reaches B at 4 pm; the second reaches A at 9 pm.
+
+      At what time was sunrise? (Give the hour, in the morning.)
+    hint: Call the time from sunrise to noon t hours. What the first walks in t hours, the second walks in 9 hours after noon.
+    a: |
+      6 am. Let the speeds be a and b. Before meeting, the first covers a·t, which the second then walks in 9 h: a·t = 9b. Likewise b·t = 4a. Multiplying: t² = 36, so t = 6 hours before noon.
+  pt:
+    title: Caminhantes ao nascer do sol
+    q: |
+      Ao nascer do sol, duas mulheres começam a caminhar, uma da vila A para a vila B e a outra de B para A, cada uma ao seu ritmo constante. Cruzam-se ao meio-dia. A primeira chega a B às 16h; a segunda chega a A às 21h.
+
+      A que horas nasceu o sol? (Dá a hora da manhã.)
+    hint: Chama t às horas entre o nascer do sol e o meio-dia. O que a primeira anda em t horas, a segunda anda nas 9 horas depois do meio-dia.
+    a: |
+      Às 6h. Sejam a e b as velocidades. Antes do encontro, a primeira percorre a·t, que a segunda depois anda em 9 h: a·t = 9b. Do mesmo modo b·t = 4a. Multiplicando: t² = 36, logo t = 6 horas antes do meio-dia.
+
+- answer: [0.5]
+  en:
+    title: Until a boy
+    q: |
+      In a certain country, every couple keeps having children until they have a boy, and then they stop. Each birth is a boy or a girl with equal chance.
+
+      In the long run, what fraction of the children are girls? (Give a decimal.)
+    hint: Look at all the births across the country, one at a time.
+    a: |
+      0.5. The stopping rule changes how big families are, but not the odds of any single birth. Every birth is still 50/50, so half of all children are girls.
+  pt:
+    title: Até nascer um rapaz
+    q: |
+      Num certo país, cada casal tem filhos até nascer um rapaz, e aí para. Cada nascimento é rapaz ou rapariga com igual probabilidade.
+
+      A longo prazo, que fração das crianças são raparigas? (Dá um decimal.)
+    hint: Olha para todos os nascimentos do país, um a um.
+    a: |
+      0,5. A regra de parar muda o tamanho das famílias, mas não as probabilidades de cada nascimento. Cada nascimento continua a ser 50/50, por isso metade das crianças são raparigas.
+
+- answer: [6]
+  en:
+    title: Cutting the cube
+    q: |
+      You want to cut a solid wooden cube into 27 equal small cubes (3 × 3 × 3). After each straight saw cut you may rearrange the pieces before the next cut.
+
+      What is the smallest number of cuts you need?
+    hint: Think about the small cube in the very centre.
+    a: |
+      6. The centre cube has 6 faces, and none of them is on the outside of the big cube, so every one of them must be made by a separate cut. And 6 cuts are enough without rearranging (2 in each direction).
+  pt:
+    title: Cortar o cubo
+    q: |
+      Queres cortar um cubo de madeira maciça em 27 cubinhos iguais (3 × 3 × 3). Depois de cada corte reto podes rearrumar as peças antes do corte seguinte.
+
+      Qual é o menor número de cortes de que precisas?
+    hint: Pensa no cubinho mesmo do centro.
+    a: |
+      6. O cubinho do centro tem 6 faces e nenhuma está à superfície do cubo grande, por isso cada uma tem de ser feita por um corte diferente. E 6 cortes chegam, sem rearrumar nada (2 em cada direção).
+
+- en:
+    title: Half a barrel
+    q: |
+      You have an open barrel (a cylinder) with some water in it, and no ruler or anything else to measure with.
+
+      How can you tell whether it's more than half full, less than half full, or exactly half full?
+    hint: Tilt it.
+    a: |
+      Tilt the barrel until the water just reaches the rim. If the water exactly reaches the edge of the bottom, it's half full (the water and the air are the same shape). If you can still see part of the bottom, it's less than half full; if the bottom edge is covered, it's more than half full.
+  pt:
+    title: Meio barril
+    q: |
+      Tens um barril aberto (um cilindro) com alguma água, e nenhuma régua nem nada para medir.
+
+      Como sabes se está mais de meio, menos de meio, ou exatamente a meio?
+    hint: Inclina-o.
+    a: |
+      Inclina o barril até a água chegar mesmo à borda. Se a água chegar exatamente à aresta do fundo, está a meio (a água e o ar têm a mesma forma). Se ainda vires parte do fundo, tem menos de metade; se a aresta do fundo ficar tapada, tem mais de metade.
+
+- answer: [16]
+  en:
+    title: Palindrome times
+    q: |
+      A digital clock shows 24-hour time from 00:00 to 23:59. Some times read the same backwards, like 12:21.
+
+      How many such times are there in a day?
+    hint: The minutes are the hour written backwards. Which hours give valid minutes?
+    a: |
+      16. For HH:MM to be a palindrome, the minutes must be the hour reversed. That's valid only when the hour's second digit is 0–5 (it becomes the first digit of the minutes): 00–05, 10–15 and 20–23, so 6 + 6 + 4 = 16.
+  pt:
+    title: Horas capicua
+    q: |
+      Um relógio digital mostra as horas de 00:00 a 23:59. Algumas horas leem-se igual de trás para a frente, como 12:21.
+
+      Quantas há num dia?
+    hint: Os minutos são a hora escrita ao contrário. Que horas dão minutos válidos?
+    a: |
+      16. Para HH:MM ser capicua, os minutos têm de ser a hora ao contrário. Isso só é válido quando o segundo dígito da hora é 0–5 (passa a ser o primeiro dígito dos minutos): 00–05, 10–15 e 20–23, ou seja, 6 + 6 + 4 = 16.
+
+- answer: [901]
+  en:
+    title: Digit total
+    q: |
+      You write down every whole number from 1 to 100 and add up all the digits you wrote. (For example, 37 contributes 3 + 7.)
+
+      What is the total?
+    hint: Think of 1 to 99 as 00 to 99. How often does each digit appear in each position?
+    a: |
+      901. Writing 00 to 99, each digit 0–9 appears 10 times as the tens digit and 10 times as the units digit, so 20 times in all: 20 × (0 + 1 + … + 9) = 20 × 45 = 900. Then 100 adds 1.
+  pt:
+    title: Soma dos algarismos
+    q: |
+      Escreves todos os números inteiros de 1 a 100 e somas todos os algarismos que escreveste. (Por exemplo, o 37 contribui com 3 + 7.)
+
+      Quanto dá o total?
+    hint: Pensa de 1 a 99 como de 00 a 99. Quantas vezes aparece cada algarismo em cada posição?
+    a: |
+      901. Escrevendo de 00 a 99, cada algarismo de 0 a 9 aparece 10 vezes nas dezenas e 10 vezes nas unidades, ou seja, 20 vezes: 20 × (0 + 1 + … + 9) = 20 × 45 = 900. O 100 junta mais 1.
+
+- answer: [50]
+  en:
+    title: Drying watermelons
+    q: |
+      You have 100 kg of watermelons that are 99% water. After a few days in the sun they've dried out a bit and are now 98% water.
+
+      How many kg do they weigh now?
+    hint: The part that isn't water doesn't change.
+    a: |
+      50 kg. The solid part is 1% of 100 kg = 1 kg, and it stays 1 kg. Now it makes up 2% of the total, so the total is 1 ÷ 0.02 = 50 kg. Losing just 1% of water content halves the weight.
+  pt:
+    title: Melancias a secar
+    q: |
+      Tens 100 kg de melancias com 99% de água. Ao fim de uns dias ao sol secaram um pouco e agora têm 98% de água.
+
+      Quantos kg pesam agora?
+    hint: A parte que não é água não muda.
+    a: |
+      50 kg. A parte sólida é 1% de 100 kg = 1 kg, e continua a ser 1 kg. Agora é 2% do total, por isso o total é 1 ÷ 0,02 = 50 kg. Perder só 1 ponto de água reduz o peso a metade.
+
+- answer: [0.3333, 0.333, 0.33]
+  tol: 0.001
+  en:
+    title: A random little cube
+    q: |
+      A 3 × 3 × 3 cube is painted on the outside and cut into 27 small cubes. You pick one small cube at random and roll it like a die.
+
+      What is the probability that the face on top is painted? (Give a decimal.)
+    hint: Count painted faces and total faces over all 27 cubes.
+    a: |
+      1/3 ≈ 0.3333. The big cube has 6 faces of 9 squares, so 54 painted small faces. The 27 small cubes have 27 × 6 = 162 faces in total. Each face is equally likely to end up on top, so the probability is 54/162 = 1/3.
+  pt:
+    title: Um cubinho ao acaso
+    q: |
+      Um cubo 3 × 3 × 3 é pintado por fora e cortado em 27 cubinhos. Escolhes um cubinho ao acaso e lanças como se fosse um dado.
+
+      Qual é a probabilidade de a face de cima estar pintada? (Dá um decimal.)
+    hint: Conta as faces pintadas e o total de faces dos 27 cubinhos.
+    a: |
+      1/3 ≈ 0,3333. O cubo grande tem 6 faces de 9 quadrados, ou seja, 54 faces pequenas pintadas. Os 27 cubinhos têm 27 × 6 = 162 faces ao todo. Cada face tem a mesma probabilidade de ficar para cima, logo a probabilidade é 54/162 = 1/3.
+
+- answer: [40]
+  en:
+    title: Soldiers and boys
+    q: |
+      10 soldiers must cross a river. The only boat belongs to two boys, and it can carry either the two boys or one soldier, never more. The boys must end up back on the starting bank with their boat.
+
+      What is the smallest number of crossings (one way counts as one) to get all the soldiers across?
+    hint: Find a 4-crossing routine that gets one soldier across and puts everything else back where it started.
+    a: |
+      40. Both boys cross (1), one boy brings the boat back (2), a soldier crosses (3), the other boy brings the boat back (4). Now both boys and the boat are back, and one soldier is across. A soldier can never row with anyone, so each soldier needs this routine: 10 × 4 = 40.
+  pt:
+    title: Soldados e rapazes
+    q: |
+      10 soldados têm de atravessar um rio. O único barco é de dois rapazes e leva ou os dois rapazes ou um soldado, nunca mais. No fim, os rapazes têm de ficar na margem de partida com o barco.
+
+      Qual é o menor número de travessias (cada sentido conta uma) para passar todos os soldados?
+    hint: Encontra uma rotina de 4 travessias que passa um soldado e deixa tudo o resto como estava.
+    a: |
+      40. Atravessam os dois rapazes (1), um rapaz traz o barco de volta (2), atravessa um soldado (3), o outro rapaz traz o barco de volta (4). Os rapazes e o barco voltaram ao início, e há um soldado do outro lado. Um soldado nunca pode ir acompanhado, por isso cada soldado precisa desta rotina: 10 × 4 = 40.
+
+- answer: [100]
+  en:
+    title: Ants on a stick
+    q: |
+      Some ants are placed anywhere on a 1-metre stick, each facing left or right. They all walk at 1 cm per second. When two ants bump into each other, both turn around instantly. When an ant reaches an end, it falls off.
+
+      What is the longest possible time, in seconds, before every ant has fallen off?
+    hint: From far away, two ants bouncing off each other look exactly like two ants walking straight through each other.
+    a: |
+      100 s. Pretend the ants pass through each other instead of bouncing: the set of positions is exactly the same, only the ants' labels swap. Then each "ghost" ant walks straight to an end, which takes at most 100 cm ÷ 1 cm/s = 100 s (one ant starting at an end facing the other way).
+  pt:
+    title: Formigas num pau
+    q: |
+      Pões umas formigas onde quiseres num pau de 1 metro, cada uma virada para a esquerda ou para a direita. Andam todas a 1 cm por segundo. Quando duas formigas chocam, dão as duas meia-volta instantaneamente. Quando uma formiga chega a uma ponta, cai.
+
+      Qual é o tempo máximo possível, em segundos, até todas terem caído?
+    hint: Vistas de longe, duas formigas que ressaltam parecem exatamente duas formigas que passam uma pela outra.
+    a: |
+      100 s. Faz de conta que as formigas passam umas pelas outras em vez de ressaltar: as posições são exatamente as mesmas, só trocam os nomes. Então cada formiga "fantasma" anda a direito até uma ponta, o que demora no máximo 100 cm ÷ 1 cm/s = 100 s (uma formiga numa ponta virada para a outra).
+
+- answer: [44]
+  en:
+    title: Minutes to noon
+    q: |
+      It is now some time in the morning. How many minutes is it before noon, if 48 minutes ago it was twice as many minutes past 9 am?
+    hint: Call the minutes before noon x. How many minutes past 9 is it now?
+    a: |
+      44 (so it's 11:16). Noon is 180 minutes after 9 am, so now is 180 − x minutes past 9. 48 minutes ago it was 132 − x minutes past 9, and that equals 2x, so x = 44. Check: 48 minutes before 11:16 is 10:28, which is 88 minutes past 9.
+  pt:
+    title: Minutos para o meio-dia
+    q: |
+      É de manhã. Quantos minutos faltam para o meio-dia, se há 48 minutos tinham passado o dobro desses minutos depois das 9h?
+    hint: Chama x aos minutos que faltam para o meio-dia. Quantos minutos passam agora das 9h?
+    a: |
+      44 (são 11h16). O meio-dia é 180 minutos depois das 9h, por isso agora são 180 − x minutos depois das 9h. Há 48 minutos eram 132 − x, e isso é igual a 2x, logo x = 44. Confirma: 48 minutos antes das 11h16 são 10h28, ou seja, 88 minutos depois das 9h.
+
+- en:
+    title: The Chevalier's bet
+    q: |
+      A gambler is offered two bets:
+
+      A: Roll one die 4 times. You win if at least one 6 comes up.
+      B: Roll two dice 24 times. You win if at least one double six comes up.
+
+      Which bet is better?
+    hint: Work out the chance of losing each bet: no 6 at all, or no double six at all.
+    a: |
+      Bet A. Losing A means no 6 in 4 rolls: (5/6)⁴ ≈ 0.482, so A wins with about 0.518. Losing B means no double six in 24 rolls: (35/36)²⁴ ≈ 0.509, so B wins with only about 0.491. This puzzle, posed by the Chevalier de Méré, helped start probability theory.
+  pt:
+    title: A aposta do cavaleiro
+    q: |
+      Um jogador tem duas apostas à escolha:
+
+      A: Lança um dado 4 vezes. Ganhas se sair pelo menos um 6.
+      B: Lança dois dados 24 vezes. Ganhas se sair pelo menos um duplo seis.
+
+      Qual é a melhor aposta?
+    hint: Calcula a probabilidade de perder cada aposta: nenhum 6, ou nenhum duplo seis.
+    a: |
+      A aposta A. Perder a A é não sair nenhum 6 em 4 lançamentos: (5/6)⁴ ≈ 0,482, por isso a A ganha com cerca de 0,518. Perder a B é não sair nenhum duplo seis em 24 lançamentos: (35/36)²⁴ ≈ 0,509, por isso a B só ganha com cerca de 0,491. Este problema, colocado pelo Cavaleiro de Méré, ajudou a criar a teoria das probabilidades.
+
+- answer: [5]
+  en:
+    title: Round table of liars
+    q: |
+      10 people sit around a round table. Each is either a knight (always tells the truth) or a knave (always lies). Every one of them says: "The person on my left is a knave."
+
+      How many knaves are at the table?
+    hint: What does a knight's statement tell you about their left neighbour? And a knave's?
+    a: |
+      5. A knight's left neighbour really is a knave. A knave is lying, so a knave's left neighbour is a knight. So knights and knaves alternate all the way round, and with 10 seats that's 5 of each.
+  pt:
+    title: Mesa redonda de mentirosos
+    q: |
+      10 pessoas estão sentadas a uma mesa redonda. Cada uma é ou um cavaleiro (diz sempre a verdade) ou um velhaco (mente sempre). Todas dizem: "A pessoa à minha esquerda é um velhaco."
+
+      Quantos velhacos há à mesa?
+    hint: O que diz a frase de um cavaleiro sobre o vizinho da esquerda? E a de um velhaco?
+    a: |
+      5. O vizinho da esquerda de um cavaleiro é mesmo um velhaco. Um velhaco mente, por isso o vizinho da esquerda de um velhaco é um cavaleiro. Logo cavaleiros e velhacos alternam à volta da mesa, e com 10 lugares são 5 de cada.
+
+- en:
+    title: Mirror clock
+    q: |
+      A clock with no numbers on its face hangs opposite a mirror. In the mirror it appears to show 4:20.
+
+      What time is it really?
+    hint: A mirror swaps left and right, so each hand's angle from 12 is reflected.
+    a: |
+      7:40. Reflection turns each angle θ (measured clockwise from 12) into 360° − θ. The minute hand at "20 minutes" (120°) is really at 240°, which is 40 minutes; the hour hand at 130° is really at 230°, which is just past 7 for 7:40. A quick rule: subtract the mirror time from 12:00.
+  pt:
+    title: Relógio no espelho
+    q: |
+      Um relógio sem números no mostrador está pendurado em frente a um espelho. No espelho parece marcar 4h20.
+
+      Que horas são na realidade?
+    hint: Um espelho troca a esquerda e a direita, por isso o ângulo de cada ponteiro a partir do 12 fica refletido.
+    a: |
+      7h40. A reflexão transforma cada ângulo θ (medido no sentido dos ponteiros a partir do 12) em 360° − θ. O ponteiro dos minutos nos "20 minutos" (120°) está na verdade a 240°, ou seja, 40 minutos; o das horas, a 130°, está na verdade a 230°, ou seja, depois das 7, para as 7h40. Regra rápida: subtrai a hora do espelho a 12h00.
+
+- answer: [200]
+  en:
+    title: Pole and platform
+    q: |
+      A train passes a pole in 10 seconds and passes completely through a 400 m platform in 30 seconds, at the same speed.
+
+      How long is the train, in metres?
+    hint: Passing the pole, the train travels its own length. Passing the platform, it travels its length plus 400 m.
+    a: |
+      200 m. The extra 20 seconds are for the extra 400 m, so the speed is 20 m/s. In 10 seconds it travels its own length: 10 × 20 = 200 m.
+  pt:
+    title: Poste e cais
+    q: |
+      Um comboio passa por um poste em 10 segundos e atravessa completamente um cais de 400 m em 30 segundos, à mesma velocidade.
+
+      Quanto mede o comboio, em metros?
+    hint: A passar o poste, o comboio percorre o próprio comprimento. A passar o cais, percorre o comprimento mais 400 m.
+    a: |
+      200 m. Os 20 segundos a mais servem para os 400 m a mais, por isso a velocidade é 20 m/s. Em 10 segundos percorre o próprio comprimento: 10 × 20 = 200 m.
+
+- answer: [3]
+  en:
+    title: The floating hat
+    q: |
+      A rower is rowing upstream. As he passes under a bridge, his hat falls into the river and floats away. 10 minutes later he notices, turns round and rows back (at the same effort) and catches the hat 1 km downstream of the bridge.
+
+      How fast does the river flow, in km/h?
+    hint: Think about it from the point of view of the water (and the hat).
+    a: |
+      3 km/h. Relative to the water, the hat stays still and the rower rows away from it for 10 minutes, so he needs another 10 minutes to row back to it. The hat floated for 20 minutes and travelled 1 km, so the river flows at 1 km per ⅓ hour = 3 km/h.
+  pt:
+    title: O chapéu a boiar
+    q: |
+      Um remador sobe o rio a remar. Quando passa debaixo de uma ponte, o chapéu cai-lhe à água e vai com a corrente. 10 minutos depois repara, dá meia-volta e rema de volta (com o mesmo esforço), e apanha o chapéu 1 km abaixo da ponte.
+
+      A que velocidade corre o rio, em km/h?
+    hint: Pensa do ponto de vista da água (e do chapéu).
+    a: |
+      3 km/h. Em relação à água, o chapéu está parado e o remador afasta-se dele durante 10 minutos, por isso precisa de mais 10 minutos para voltar. O chapéu andou à deriva 20 minutos e percorreu 1 km, ou seja, o rio corre a 1 km por ⅓ de hora = 3 km/h.
+
+- en:
+    title: Hairs in Lisbon
+    q: |
+      Are there, right now, at least two people in Lisbon with exactly the same number of hairs on their heads? (Not counting bald people.)
+
+      You can't count anyone's hair.
+    hint: A human head has at most about 150,000 hairs. Lisbon has over 500,000 people.
+    a: |
+      Yes, for certain. Nobody has more than about 150,000 hairs, so there are only about 150,000 possible counts. With more than 500,000 people, some count must be shared. This is the pigeonhole principle: more pigeons than holes means some hole holds two.
+  pt:
+    title: Cabelos em Lisboa
+    q: |
+      Há, neste momento, pelo menos duas pessoas em Lisboa com exatamente o mesmo número de cabelos na cabeça? (Sem contar os carecas.)
+
+      Não podes contar o cabelo de ninguém.
+    hint: Uma cabeça tem no máximo uns 150 000 cabelos. Lisboa tem mais de 500 000 habitantes.
+    a: |
+      Sim, de certeza. Ninguém tem mais de uns 150 000 cabelos, por isso só há cerca de 150 000 números possíveis. Com mais de 500 000 pessoas, algum número tem de se repetir. É o princípio das gavetas: mais pombos do que gavetas obriga a que uma gaveta tenha dois.
+
+- en:
+    title: Two hats, one right
+    q: |
+      Two friends will each get a hat, red or blue, chosen at random. Each will see the other's hat but not their own. Then, at the same moment and with no signals, each writes down a guess for their own hat colour. They win if at least one of them is right.
+
+      They can agree a plan beforehand. Find a plan that always wins.
+    hint: One friend should bet that the hats match; the other that they're different.
+    a: |
+      Friend A writes the colour he sees on B. Friend B writes the opposite of the colour he sees on A. If the hats are the same colour, A is right; if they're different, B is right. One of the two must be the case.
+  pt:
+    title: Dois chapéus, um acerto
+    q: |
+      Dois amigos vão receber cada um um chapéu, vermelho ou azul, ao acaso. Cada um vê o chapéu do outro mas não o seu. Depois, ao mesmo tempo e sem sinais, cada um escreve um palpite para a cor do seu chapéu. Ganham se pelo menos um acertar.
+
+      Podem combinar um plano antes. Encontra um plano que ganhe sempre.
+    hint: Um dos amigos aposta que os chapéus são iguais; o outro, que são diferentes.
+    a: |
+      O amigo A escreve a cor que vê no B. O amigo B escreve a cor contrária à que vê no A. Se os chapéus forem da mesma cor, o A acerta; se forem diferentes, acerta o B. Um dos dois casos tem de acontecer.
+
+- answer: [2178]
+  en:
+    title: Four times reversed
+    q: |
+      There's a 4-digit number that, when multiplied by 4, gives the same digits in reverse order. (ABCD × 4 = DCBA.)
+
+      What is the number?
+    hint: The product has only 4 digits, so A can only be 1 or 2. And DCBA is even, so A must be…
+    a: |
+      2178 (2178 × 4 = 8712). A must be 2 (the product stays under 10000 and ends in A, which must be even). Then D × 4 ends in 2 and D ≥ 8, so D = 8. Then B must be small (no carry into the thousands), and checking the middle digits gives B = 1, C = 7.
+  pt:
+    title: Quatro vezes ao contrário
+    q: |
+      Há um número de 4 algarismos que, multiplicado por 4, dá os mesmos algarismos pela ordem inversa. (ABCD × 4 = DCBA.)
+
+      Que número é?
+    hint: O produto só tem 4 algarismos, por isso A só pode ser 1 ou 2. E DCBA é par, logo A tem de ser…
+    a: |
+      2178 (2178 × 4 = 8712). A tem de ser 2 (o produto fica abaixo de 10000 e acaba em A, que tem de ser par). Então D × 4 acaba em 2 e D ≥ 8, logo D = 8. B tem de ser pequeno (sem transporte para os milhares), e as casas do meio dão B = 1, C = 7.
+
+- answer: [70]
+  en:
+    title: Two swimmers
+    q: |
+      Two swimmers start at the same moment from opposite ends of a pool, each at a steady speed, turning instantly at the walls. They pass each other for the first time 30 m from one end, and the second time 20 m from the other end.
+
+      How long is the pool, in metres?
+    hint: By the first meeting they've swum one pool length together. By the second meeting, how many?
+    a: |
+      70 m. Let the length be L. At the first meeting they've swum L together, and the first swimmer has done 30 m. At the second meeting they've swum 3L together, so the first swimmer has done 3 × 30 = 90 m. That's one full length plus 20 m back: L + 20 = 90, so L = 70.
+  pt:
+    title: Dois nadadores
+    q: |
+      Dois nadadores partem ao mesmo tempo de pontas opostas de uma piscina, cada um a velocidade constante, e viram instantaneamente nas paredes. Cruzam-se a primeira vez a 30 m de uma ponta e a segunda vez a 20 m da outra ponta.
+
+      Quanto mede a piscina, em metros?
+    hint: Até ao primeiro encontro, nadaram juntos um comprimento. Até ao segundo, quantos?
+    a: |
+      70 m. Seja L o comprimento. No primeiro encontro nadaram L juntos, e o primeiro nadador fez 30 m. No segundo encontro nadaram 3L juntos, por isso o primeiro nadador fez 3 × 30 = 90 m. Isso é um comprimento inteiro mais 20 m de volta: L + 20 = 90, logo L = 70.
+
+- en:
+    title: Knight, knave and spy
+    q: |
+      Of A, B and C, one is a knight (always tells the truth), one is a knave (always lies) and one is a spy (may say anything).
+
+      A says: "C is a knave."
+      B says: "A is a knight."
+      C says: "I am the spy."
+
+      Who is who?
+    hint: Start with C. Can a knight say "I am the spy"?
+    a: |
+      A is the knight, B is the spy, C is the knave.
+
+      C can't be the knight (a knight wouldn't falsely claim to be the spy). If C were the spy, A's statement would be false, so A would be the knave and B the knight, but then B's "A is a knight" would be a lie. So C is the knave. Then A told the truth, so A isn't the knave; if A were the spy, B would be the knight and B's statement would be false. So A is the knight and B is the spy.
+  pt:
+    title: Cavaleiro, velhaco e espião
+    q: |
+      Entre A, B e C, um é cavaleiro (diz sempre a verdade), outro é velhaco (mente sempre) e outro é espião (pode dizer qualquer coisa).
+
+      A diz: "O C é velhaco."
+      B diz: "O A é cavaleiro."
+      C diz: "Eu sou o espião."
+
+      Quem é quem?
+    hint: Começa pelo C. Um cavaleiro pode dizer "Eu sou o espião"?
+    a: |
+      O A é o cavaleiro, o B é o espião, o C é o velhaco.
+
+      O C não pode ser cavaleiro (um cavaleiro não diria falsamente que é o espião). Se o C fosse o espião, a frase do A seria falsa, logo o A seria o velhaco e o B o cavaleiro, mas então o "O A é cavaleiro" do B seria mentira. Portanto o C é o velhaco. Então o A disse a verdade, por isso não é velhaco; se o A fosse o espião, o B seria cavaleiro e a frase do B seria falsa. Logo o A é o cavaleiro e o B o espião.
+
+- en:
+    title: East or west
+    q: |
+      Tiago's two grandmothers live at opposite ends of a metro line, one east and one west. On Sundays he goes to the station at a completely random time and takes the first train that comes, in either direction. Trains run every 10 minutes in each direction.
+
+      Yet he ends up at his eastern grandmother's about 9 Sundays out of 10. How can that be?
+    hint: Both trains come every 10 minutes, but not necessarily at the same moment.
+    a: |
+      The timetables are offset. Suppose the eastbound train always comes 1 minute BEFORE the westbound one (eastbound at :09, :19, …, westbound at :10, :20, …). If he arrives in the 9 minutes after a westbound train, the next train is eastbound; only if he arrives in the 1 minute between an eastbound and a westbound train does he go west. So he goes east 90% of the time.
+  pt:
+    title: Este ou oeste
+    q: |
+      As duas avós do Tiago moram em pontas opostas de uma linha de metro, uma a este e outra a oeste. Aos domingos ele vai para a estação a uma hora completamente ao acaso e apanha o primeiro metro que vier, para qualquer lado. Há metros de 10 em 10 minutos em cada sentido.
+
+      Mesmo assim, acaba em casa da avó do este cerca de 9 domingos em cada 10. Como é possível?
+    hint: Os dois metros passam de 10 em 10 minutos, mas não têm de passar ao mesmo tempo.
+    a: |
+      Os horários estão desfasados. Se o metro para este passar sempre 1 minuto ANTES do metro para oeste (por exemplo, para este às :09, :19, … e para oeste às :10, :20, …), então o próximo metro é o de este sempre que ele chega nos 9 minutos depois de passar um metro para oeste, e só é o de oeste se chegar no minuto entre os dois. Por isso vai para este 90% das vezes.
+
+- answer: [6]
+  en:
+    title: Knight's journey
+    q: |
+      A chess knight stands on the bottom-left corner of an empty 8 × 8 board (a1).
+
+      What is the smallest number of moves it needs to reach the opposite corner (h8)?
+    hint: Each knight move changes the sum of the two coordinates by at most 3.
+    a: |
+      6. The knight must go 7 squares right and 7 up, 14 in total, and each move covers at most 3, so it needs at least 5 moves. But every knight move changes the colour of its square, and a1 and h8 are the same colour, so the number of moves must be even: at least 6. Six works, for example a1–c2–e3–g4–h6–f7–h8.
+  pt:
+    title: A viagem do cavalo
+    q: |
+      Um cavalo de xadrez está no canto inferior esquerdo de um tabuleiro 8 × 8 vazio (a1).
+
+      Qual é o menor número de jogadas de que precisa para chegar ao canto oposto (h8)?
+    hint: Cada salto do cavalo muda a soma das duas coordenadas em no máximo 3.
+    a: |
+      6. O cavalo tem de andar 7 casas para a direita e 7 para cima, 14 ao todo, e cada salto cobre no máximo 3, por isso precisa de pelo menos 5. Mas cada salto muda a cor da casa, e a1 e h8 têm a mesma cor, por isso o número de saltos tem de ser par: pelo menos 6. Seis chegam, por exemplo a1–c2–e3–g4–h6–f7–h8.
+
+- answer: [1089]
+  en:
+    title: Always the same
+    q: |
+      Pick a 3-digit number whose first and last digits differ by at least 2, like 732. Reverse it (237) and subtract the smaller from the larger (732 − 237 = 495). Now reverse the result (594) and add (495 + 594).
+
+      Whatever number you start with, you get the same answer. What is it?
+    hint: Try it with a couple of numbers. Then think about the middle digit of the difference.
+    a: |
+      1089. If the number is abc with a > c, the difference is 99 × (a − c), which is always 198, 297, 396, 495, 594, 693, 792 or 891: middle digit 9, outer digits adding to 9. Adding any of these to its reverse gives 900 + 180 + 9 = 1089.
+  pt:
+    title: Sempre o mesmo
+    q: |
+      Escolhe um número de 3 algarismos em que o primeiro e o último diferem pelo menos 2, como 732. Inverte-o (237) e subtrai o menor ao maior (732 − 237 = 495). Agora inverte o resultado (594) e soma (495 + 594).
+
+      Seja qual for o número inicial, dá sempre o mesmo. Quanto dá?
+    hint: Experimenta com dois ou três números. Depois pensa no algarismo do meio da diferença.
+    a: |
+      1089. Se o número for abc com a > c, a diferença é 99 × (a − c), que é sempre 198, 297, 396, 495, 594, 693, 792 ou 891: algarismo do meio 9, e os das pontas somam 9. Somar qualquer um deles ao seu inverso dá 900 + 180 + 9 = 1089.
+
+- answer: [0.7475, 0.747, 0.75]
+  tol: 0.001
+  en:
+    title: Two jars
+    q: |
+      You have 50 white marbles, 50 black marbles and two empty jars. You may put the marbles into the jars however you like (all 100 must be used, and no jar may be empty). Then someone picks a jar at random and draws a random marble from it.
+
+      What is the highest possible chance that the marble is white? (Four decimals.)
+    hint: One jar can be made a sure thing.
+    a: |
+      74/99 ≈ 0.7475. Put a single white marble in one jar and everything else (49 white, 50 black) in the other. Then the chance is ½ × 1 + ½ × 49/99 = 74/99.
+  pt:
+    title: Dois frascos
+    q: |
+      Tens 50 berlindes brancos, 50 pretos e dois frascos vazios. Podes distribuir os berlindes pelos frascos como quiseres (tens de usar os 100, e nenhum frasco pode ficar vazio). Depois alguém escolhe um frasco ao acaso e tira um berlinde ao acaso.
+
+      Qual é a maior probabilidade possível de o berlinde ser branco? (Quatro casas decimais.)
+    hint: Um dos frascos pode ser uma aposta certa.
+    a: |
+      74/99 ≈ 0,7475. Põe um único berlinde branco num frasco e todos os outros (49 brancos e 50 pretos) no outro. A probabilidade fica ½ × 1 + ½ × 49/99 = 74/99.
+
+- answer: [16]
+  en:
+    title: The fish
+    q: |
+      A fish's head weighs 2 kg. Its tail weighs as much as the head plus half the body. The body weighs as much as the head and the tail together.
+
+      How many kg does the whole fish weigh?
+    hint: Write it as two equations: T = 2 + B/2 and B = 2 + T.
+    a: |
+      16 kg. Substituting B = 2 + T into T = 2 + B/2 gives T = 2 + 1 + T/2, so T = 6. Then B = 8, and the whole fish is 2 + 6 + 8 = 16 kg.
+  pt:
+    title: O peixe
+    q: |
+      A cabeça de um peixe pesa 2 kg. A cauda pesa o mesmo que a cabeça mais metade do corpo. O corpo pesa o mesmo que a cabeça e a cauda juntas.
+
+      Quantos kg pesa o peixe inteiro?
+    hint: Escreve duas equações: Ca = 2 + Co/2 e Co = 2 + Ca.
+    a: |
+      16 kg. Pondo Co = 2 + Ca em Ca = 2 + Co/2 fica Ca = 2 + 1 + Ca/2, logo Ca = 6. Então Co = 8, e o peixe inteiro pesa 2 + 6 + 8 = 16 kg.
+
+- answer: [33]
+  en:
+    title: Counted twice
+    q: |
+      A book's pages are numbered 1, 2, 3, … up to the last page. Adding up all the page numbers, Marta gets 1986, but she accidentally added one page number twice.
+
+      Which page number did she add twice?
+    hint: 1 + 2 + … + n = n(n + 1)/2. Find the n that gets just below 1986.
+    a: |
+      33. The sum up to 62 is 62 × 63 / 2 = 1953, and up to 63 it's 2016 (too much). So the book has 62 pages and the extra is 1986 − 1953 = 33.
+  pt:
+    title: Contada duas vezes
+    q: |
+      As páginas de um livro estão numeradas 1, 2, 3, … até à última. Ao somar todos os números das páginas, a Marta obteve 1986, mas sem querer somou um dos números duas vezes.
+
+      Que número de página somou duas vezes?
+    hint: 1 + 2 + … + n = n(n + 1)/2. Encontra o n que fica logo abaixo de 1986.
+    a: |
+      33. A soma até 62 é 62 × 63 / 2 = 1953, e até 63 é 2016 (demais). Por isso o livro tem 62 páginas e o que está a mais é 1986 − 1953 = 33.
+
+- answer: [8]
+  en:
+    title: Pocket change
+    q: |
+      You want to carry euro coins (1, 2, 5, 10, 20 and 50 cent) so that you can pay any amount from 1 to 99 cents exactly, without getting change.
+
+      What is the smallest number of coins you need?
+    hint: Build up: which coins cover 1 to 4 cents, then 1 to 9, then 1 to 19…?
+    a: |
+      8: 1, 2, 2, 5, 10, 20, 20, 50. The coins 1, 2, 2 make 1–5; adding 5 makes 1–10; 10 makes 1–20; 20, 20 make 1–60; 50 makes 1–110. Fewer doesn't work: covering 1–4 already takes 3 coins (there's no 3 or 4 cent coin) worth at most 5 cents, and 4 more coins can't both bring the total up to 99 and leave no gaps along the way (checking all the options confirms it).
+  pt:
+    title: Trocos no bolso
+    q: |
+      Queres andar com moedas de euro (1, 2, 5, 10, 20 e 50 cêntimos) de forma a pagar qualquer valor de 1 a 99 cêntimos certo, sem receber troco.
+
+      Qual é o menor número de moedas de que precisas?
+    hint: Vai por partes: que moedas cobrem 1 a 4 cêntimos, depois 1 a 9, depois 1 a 19…?
+    a: |
+      8: 1, 2, 2, 5, 10, 20, 20, 50. As moedas 1, 2, 2 fazem 1–5; com o 5, 1–10; com o 10, 1–20; com 20, 20, 1–60; com o 50, 1–110. Com menos não dá: cobrir 1–4 já gasta 3 moedas (não há moedas de 3 nem de 4) que valem no máximo 5 cêntimos, e mais 4 moedas não conseguem levar o total até 99 sem deixar buracos pelo caminho (verificando todas as hipóteses, confirma-se).
+
+- answer: [7]
+  en:
+    title: Sharing the bread
+    q: |
+      Ana has 5 loaves and Bruno has 3. Carlos has none. The three of them share all 8 loaves equally, and Carlos pays 8 coins for his share.
+
+      How should the 8 coins be split fairly? How many does Ana get?
+    hint: Each person eats 8/3 loaves. How much of their own bread did Ana and Bruno each give to Carlos?
+    a: |
+      Ana gets 7 and Bruno gets 1. Each person eats 8/3 loaves. Ana gave away 5 − 8/3 = 7/3, Bruno gave away 3 − 8/3 = 1/3. Carlos paid 8 coins for 8/3 loaves, i.e. 3 coins per loaf, so Ana gets 7 and Bruno 1. (Not 5 and 3!)
+  pt:
+    title: Partilhar o pão
+    q: |
+      A Ana tem 5 pães e o Bruno tem 3. O Carlos não tem nenhum. Os três dividem os 8 pães em partes iguais, e o Carlos paga 8 moedas pela sua parte.
+
+      Como se dividem as 8 moedas de forma justa? Quantas recebe a Ana?
+    hint: Cada um come 8/3 de pão. Quanto do seu pão deram a Ana e o Bruno ao Carlos?
+    a: |
+      A Ana recebe 7 e o Bruno 1. Cada um come 8/3 de pão. A Ana deu 5 − 8/3 = 7/3, o Bruno deu 3 − 8/3 = 1/3. O Carlos pagou 8 moedas por 8/3 de pão, ou seja, 3 moedas por pão, por isso a Ana recebe 7 e o Bruno 1. (Não é 5 e 3!)

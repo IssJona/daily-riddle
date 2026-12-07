@@ -1,5 +1,5 @@
 // Bump VERSION whenever app files change so installed apps refresh their cache.
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL = ["./", "index.html", "app.js", "firebase.js", "manifest.webmanifest",
                "icon-180.png", "icon-192.png", "icon-512.png", "data/index.json"];
 

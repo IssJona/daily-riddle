@@ -1204,3 +1204,591 @@
     hint: Divide-o em triângulos a partir de um vértice.
     a: |
       720°. A partir de um vértice divides o hexágono em 4 triângulos: 4 × 180 = 720.
+
+- en:
+    title: The surgeon
+    q: |
+      A father and his son are in a car accident. The father is unhurt, but the son is rushed to hospital. The surgeon on duty looks at the boy and says: "I can't operate on him. He's my son."
+
+      How is that possible?
+    hint: Check what you assumed about the surgeon.
+    a: |
+      The surgeon is the boy's mother (or his other father). Nothing in the story says the surgeon is a man.
+  pt:
+    title: O cirurgião
+    q: |
+      Um pai e o filho têm um acidente de carro. O pai sai ileso, mas o filho é levado de urgência para o hospital. O cirurgião de serviço olha para o rapaz e diz: "Não o posso operar. É o meu filho."
+
+      Como é possível?
+    hint: Repara no que assumiste sobre quem está a operar.
+    a: |
+      Quem opera é a mãe do rapaz (ou o outro pai). Nada na história diz que é um homem.
+
+- answer: [2]
+  en:
+    title: Three apples
+    q: |
+      There are 3 apples on a table and you take away 2.
+
+      How many apples do you have?
+    hint: Read the question again. It doesn't ask how many are left on the table.
+    a: |
+      2. You took them, so you have them. (1 is left on the table.)
+  pt:
+    title: Três maçãs
+    q: |
+      Há 3 maçãs em cima de uma mesa e tu tiras 2.
+
+      Quantas maçãs tens?
+    hint: Lê outra vez a pergunta. Não pergunta quantas ficam na mesa.
+    a: |
+      2. Foste tu que as tiraste, por isso estão contigo. (Na mesa fica 1.)
+
+- answer: [7]
+  en:
+    title: Brothers and sisters
+    q: |
+      A girl has as many brothers as sisters. Each of her brothers has twice as many sisters as brothers.
+
+      How many children are in the family?
+    hint: Nobody counts themselves. Call the number of boys B and girls G.
+    a: |
+      7 (4 girls and 3 boys).
+
+      The girl sees G − 1 sisters and B brothers, so B = G − 1. A boy sees G sisters and B − 1 brothers, so G = 2(B − 1). Then G = 2(G − 2), so G = 4 and B = 3.
+  pt:
+    title: Irmãos e irmãs
+    q: |
+      Uma rapariga tem tantos irmãos como irmãs. Cada um dos irmãos dela tem o dobro de irmãs do que de irmãos.
+
+      Quantos filhos há na família?
+    hint: Ninguém se conta a si próprio. Chama R ao número de rapazes e M ao de raparigas.
+    a: |
+      7 (4 raparigas e 3 rapazes).
+
+      A rapariga vê M − 1 irmãs e R irmãos, logo R = M − 1. Um rapaz vê M irmãs e R − 1 irmãos, logo M = 2(R − 1). Então M = 2(M − 2), ou seja, M = 4 e R = 3.
+
+- answer: [75]
+  en:
+    title: Up to the sixth floor
+    q: |
+      Walking up the stairs from the 1st floor to the 3rd floor takes you 30 seconds.
+
+      At the same pace, how many seconds does it take from the 1st floor to the 6th?
+    hint: Count flights of stairs, not floors.
+    a: |
+      75. From the 1st to the 3rd floor is 2 flights, so 15 seconds per flight. From the 1st to the 6th is 5 flights: 5 × 15 = 75.
+  pt:
+    title: Até ao sexto andar
+    q: |
+      Subir as escadas do 1.º ao 3.º andar demora-te 30 segundos.
+
+      Ao mesmo ritmo, quantos segundos demoras do 1.º ao 6.º andar?
+    hint: Conta lanços de escada, não andares.
+    a: |
+      75. Do 1.º ao 3.º andar são 2 lanços, ou seja, 15 segundos por lanço. Do 1.º ao 6.º são 5 lanços: 5 × 15 = 75.
+
+- en:
+    title: Two barbers
+    q: |
+      A small town has only two barbers. One has a beautifully neat haircut; the other's haircut is a mess.
+
+      Which one should you go to?
+    hint: Who cuts each barber's hair?
+    a: |
+      The one with the messy haircut. Each barber can't cut his own hair, so they cut each other's. The messy barber is the one who gave the other his great haircut.
+  pt:
+    title: Dois barbeiros
+    q: |
+      Uma vila pequena tem só dois barbeiros. Um tem um corte de cabelo impecável; o do outro é um desastre.
+
+      A qual deves ir?
+    hint: Quem corta o cabelo a cada barbeiro?
+    a: |
+      Ao do corte desastrado. Nenhum barbeiro corta o próprio cabelo, por isso cortam um ao outro. Foi o do corte desastrado que fez o corte impecável do outro.
+
+- en:
+    title: Six glasses
+    q: |
+      Six glasses stand in a row. The first three are full of water and the last three are empty.
+
+      By moving only ONE glass, make the glasses alternate: full, empty, full, empty, full, empty.
+    hint: Moving a glass doesn't have to mean changing its place in the row.
+    a: |
+      Pick up the 2nd glass, pour its water into the 5th glass and put it back. The row is now full, empty, full, empty, full, empty.
+  pt:
+    title: Seis copos
+    q: |
+      Seis copos estão em fila. Os três primeiros estão cheios de água e os três últimos estão vazios.
+
+      Mexendo em apenas UM copo, faz com que fiquem alternados: cheio, vazio, cheio, vazio, cheio, vazio.
+    hint: Mexer num copo não tem de ser mudá-lo de lugar na fila.
+    a: |
+      Pega no 2.º copo, despeja a água no 5.º e volta a pousá-lo no sítio. A fila fica cheio, vazio, cheio, vazio, cheio, vazio.
+
+- en:
+    title: The day after tomorrow
+    q: |
+      The day after tomorrow is the day before Sunday.
+
+      What day is it today?
+    hint: Work out which day "the day before Sunday" is first.
+    a: |
+      Thursday. The day before Sunday is Saturday, and Saturday is the day after tomorrow, so today is Thursday.
+  pt:
+    title: Depois de amanhã
+    q: |
+      Depois de amanhã é a véspera de domingo.
+
+      Que dia é hoje?
+    hint: Descobre primeiro que dia é a véspera de domingo.
+    a: |
+      Quinta-feira. A véspera de domingo é sábado, e sábado é depois de amanhã, por isso hoje é quinta-feira.
+
+- en:
+    title: Into the forest
+    q: |
+      How far can a dog run into a forest?
+    hint: Think about the moment it passes the middle.
+    a: |
+      Halfway. After the middle it's running out of the forest, not into it.
+  pt:
+    title: Para dentro da floresta
+    q: |
+      Até onde pode um cão correr para dentro de uma floresta?
+    hint: Pensa no momento em que passa o meio.
+    a: |
+      Até meio. Depois do meio já está a correr para fora da floresta, não para dentro.
+
+- answer: [20]
+  en:
+    title: Halving the wallet
+    q: |
+      I spent half my money on lunch, then half of what was left on a book. I now have €5.
+
+      How many euros did I start with?
+    hint: Work backwards from the €5.
+    a: |
+      €20. Before the book I had 2 × 5 = €10; before lunch I had 2 × 10 = €20.
+  pt:
+    title: Carteira a meio
+    q: |
+      Gastei metade do meu dinheiro no almoço e depois metade do que sobrou num livro. Agora tenho 5 €.
+
+      Com quantos euros comecei?
+    hint: Anda para trás a partir dos 5 €.
+    a: |
+      20 €. Antes do livro tinha 2 × 5 = 10 €; antes do almoço tinha 2 × 10 = 20 €.
+
+- answer: [15]
+  en:
+    title: Hidden faces
+    q: |
+      A die sits on a table. From where you stand you can see three faces: 1 on top, and 2 and 3 on two sides. On a die, opposite faces always add up to 7.
+
+      What is the total of the three faces you can't see?
+    hint: Each hidden face is opposite one you can see.
+    a: |
+      15. The hidden faces are opposite 1, 2 and 3, so they are 6, 5 and 4: 6 + 5 + 4 = 15.
+  pt:
+    title: Faces escondidas
+    q: |
+      Um dado está pousado numa mesa. De onde estás vês três faces: o 1 em cima, e o 2 e o 3 de lado. Num dado, as faces opostas somam sempre 7.
+
+      Quanto somam as três faces que não vês?
+    hint: Cada face escondida é a oposta de uma que vês.
+    a: |
+      15. As faces escondidas são as opostas do 1, do 2 e do 3, ou seja, 6, 5 e 4: 6 + 5 + 4 = 15.
+
+- answer: [1]
+  en:
+    title: Head start
+    q: |
+      In a 100 m race, Ana beats Bea by 10 m: when Ana crosses the line, Bea has run 90 m. For the rematch, to be fair, Ana starts 10 m behind the start line. Both run at the same speeds as before.
+
+      Who wins, and by how many metres?
+    hint: Where are they when Ana has run 100 m?
+    a: |
+      Ana wins by 1 m. When Ana has run 100 m (10 m short of the line), Bea has run 90 m, also 10 m short, so they're level. Ana is faster, so she pulls ahead over the last 10 m: by the time she runs 10 m, Bea runs 9.
+  pt:
+    title: Partida atrasada
+    q: |
+      Numa corrida de 100 m, a Ana ganha à Bia por 10 m: quando a Ana cruza a meta, a Bia correu 90 m. Na desforra, para ser justo, a Ana parte 10 m atrás da linha de partida. As duas correm às mesmas velocidades de antes.
+
+      Quem ganha, e por quantos metros?
+    hint: Onde estão quando a Ana já correu 100 m?
+    a: |
+      Ganha a Ana, por 1 m. Quando a Ana correu 100 m (a 10 m da meta), a Bia correu 90 m, também a 10 m da meta, por isso estão empatadas. A Ana é mais rápida e passa à frente nos últimos 10 m: enquanto ela corre 10 m, a Bia corre 9.
+
+- en:
+    title: Electric train
+    q: |
+      An electric train is travelling north at 100 km/h. A strong wind is blowing from the west.
+
+      Which way does the smoke from the train blow?
+    hint: What kind of train is it?
+    a: |
+      Nowhere. Electric trains don't make smoke.
+  pt:
+    title: Comboio elétrico
+    q: |
+      Um comboio elétrico segue para norte a 100 km/h. Sopra um vento forte de oeste.
+
+      Para que lado vai o fumo do comboio?
+    hint: Que tipo de comboio é?
+    a: |
+      Para lado nenhum. Os comboios elétricos não deitam fumo.
+
+- en:
+    title: The rooster's egg
+    q: |
+      A rooster lays an egg right on the top of a pointed barn roof.
+
+      Which side does the egg roll down?
+    hint: Who lays eggs?
+    a: |
+      Neither. Roosters don't lay eggs.
+  pt:
+    title: O ovo do galo
+    q: |
+      Um galo põe um ovo mesmo no cimo de um telhado de duas águas.
+
+      Para que lado rola o ovo?
+    hint: Quem é que põe ovos?
+    a: |
+      Para nenhum. Os galos não põem ovos.
+
+- en:
+    title: Two cyclists
+    q: |
+      Two cyclists start 60 km apart and ride straight towards each other. One rides at 20 km/h, the other at 10 km/h.
+
+      When they meet, which of them is further from the faster cyclist's starting point?
+    hint: Where exactly is each of them at the moment they meet?
+    a: |
+      Neither. When they meet they're at the same spot, so they're exactly the same distance from any point.
+  pt:
+    title: Dois ciclistas
+    q: |
+      Dois ciclistas partem a 60 km um do outro e pedalam em linha reta ao encontro um do outro. Um vai a 20 km/h, o outro a 10 km/h.
+
+      Quando se encontram, qual deles está mais longe do ponto de partida do mais rápido?
+    hint: Onde está cada um no momento em que se cruzam?
+    a: |
+      Nenhum. Quando se encontram estão no mesmo sítio, por isso estão exatamente à mesma distância de qualquer ponto.
+
+- answer: [9]
+  en:
+    title: Twice as old
+    q: |
+      In 3 years I'll be twice as old as I was 3 years ago.
+
+      How old am I?
+    hint: Call your age x and write the sentence as an equation.
+    a: |
+      9. x + 3 = 2(x − 3) gives x + 3 = 2x − 6, so x = 9. Check: in 3 years 12, 3 years ago 6.
+  pt:
+    title: O dobro da idade
+    q: |
+      Daqui a 3 anos vou ter o dobro da idade que tinha há 3 anos.
+
+      Que idade tenho?
+    hint: Chama x à tua idade e escreve a frase como uma equação.
+    a: |
+      9. x + 3 = 2(x − 3) dá x + 3 = 2x − 6, logo x = 9. Confirma: daqui a 3 anos 12, há 3 anos 6.
+
+- answer: [4]
+  en:
+    title: Cats in the corners
+    q: |
+      A square room has a cat sitting in each corner. Each cat sees 3 other cats.
+
+      How many cats are in the room?
+    hint: Don't add them up too fast.
+    a: |
+      4. One cat per corner, and each one sees the other three.
+  pt:
+    title: Gatos nos cantos
+    q: |
+      Numa sala quadrada há um gato sentado em cada canto. Cada gato vê 3 outros gatos.
+
+      Quantos gatos há na sala?
+    hint: Não somes depressa demais.
+    a: |
+      4. Um gato por canto, e cada um vê os outros três.
+
+- answer: [0]
+  en:
+    title: A hole in the ground
+    q: |
+      How many cubic metres of earth are there in a hole 2 m long, 2 m wide and 2 m deep?
+    hint: What is a hole?
+    a: |
+      None. It's a hole: the earth has been taken out.
+  pt:
+    title: Um buraco no chão
+    q: |
+      Quantos metros cúbicos de terra há num buraco com 2 m de comprimento, 2 m de largura e 2 m de profundidade?
+    hint: O que é um buraco?
+    a: |
+      Nenhum. É um buraco: a terra foi tirada.
+
+- answer: [6]
+  en:
+    title: Boiling eggs
+    q: |
+      It takes 6 minutes to boil one egg.
+
+      How many minutes does it take to boil 3 eggs together in the same pot?
+    hint: Do the eggs take turns?
+    a: |
+      6. All three cook at the same time.
+  pt:
+    title: Ovos cozidos
+    q: |
+      Cozer um ovo demora 6 minutos.
+
+      Quantos minutos demora cozer 3 ovos juntos no mesmo tacho?
+    hint: Os ovos cozem à vez?
+    a: |
+      6. Os três cozem ao mesmo tempo.
+
+- answer: [33]
+  en:
+    title: Doubling sequence
+    q: |
+      What comes next?
+
+      2, 3, 5, 9, 17, ?
+    hint: Look at the gaps between the numbers.
+    a: |
+      33. The gaps are 1, 2, 4, 8, so the next gap is 16: 17 + 16 = 33. (Equivalently, each number is double the previous one minus 1.)
+  pt:
+    title: Sequência a dobrar
+    q: |
+      O que vem a seguir?
+
+      2, 3, 5, 9, 17, ?
+    hint: Olha para as diferenças entre os números.
+    a: |
+      33. As diferenças são 1, 2, 4, 8, por isso a seguinte é 16: 17 + 16 = 33. (Ou: cada número é o dobro do anterior menos 1.)
+
+- answer: [100]
+  en:
+    title: Exam average
+    q: |
+      Rui scored 70, 80 and 90 in his first three tests.
+
+      What must he score in the fourth test to get an average of 85?
+    hint: An average of 85 over 4 tests means a total of how much?
+    a: |
+      100. He needs 4 × 85 = 340 points in total and has 70 + 80 + 90 = 240, so he needs 100.
+  pt:
+    title: Média dos testes
+    q: |
+      O Rui teve 70, 80 e 90 nos três primeiros testes.
+
+      Quanto tem de ter no quarto teste para ficar com média de 85?
+    hint: Média de 85 em 4 testes é quanto no total?
+    a: |
+      100. Precisa de 4 × 85 = 340 pontos no total e tem 70 + 80 + 90 = 240, por isso precisa de 100.
+
+- en:
+    title: Who is tallest?
+    q: |
+      Ana is taller than Bia. Carla is shorter than Bia. Dora is taller than Ana.
+
+      Who is the tallest?
+    hint: Put them in a line from shortest to tallest.
+    a: |
+      Dora. From shortest to tallest: Carla, Bia, Ana, Dora.
+  pt:
+    title: Quem é a mais alta?
+    q: |
+      A Ana é mais alta do que a Bia. A Carla é mais baixa do que a Bia. A Dora é mais alta do que a Ana.
+
+      Quem é a mais alta?
+    hint: Põe-nas numa fila da mais baixa para a mais alta.
+    a: |
+      A Dora. Da mais baixa para a mais alta: Carla, Bia, Ana, Dora.
+
+- en:
+    title: The man in the lift
+    q: |
+      A man lives on the 10th floor. Every morning he takes the lift down to the ground floor. Every evening he takes the lift up to the 7th floor and walks the last three floors, unless it's raining or someone else is in the lift; then he goes all the way to the 10th.
+
+      Why?
+    hint: What does an umbrella let him do?
+    a: |
+      He's short and can only reach the button for the 7th floor. On rainy days he presses 10 with his umbrella, and if someone else is in the lift he asks them to press it.
+  pt:
+    title: O homem do elevador
+    q: |
+      Um homem mora no 10.º andar. Todas as manhãs desce de elevador até ao rés-do-chão. Todas as tardes sobe de elevador até ao 7.º andar e faz os últimos três a pé, exceto quando chove ou vai mais alguém no elevador; aí sobe até ao 10.º.
+
+      Porquê?
+    hint: O que é que um guarda-chuva lhe permite fazer?
+    a: |
+      É baixinho e só chega ao botão do 7.º andar. Nos dias de chuva carrega no 10 com o guarda-chuva, e se vai mais alguém no elevador pede-lhe que carregue.
+
+- answer: [48]
+  en:
+    title: Floor tiles
+    q: |
+      A room is 3 m by 4 m. You cover the floor with square tiles that are 50 cm on each side.
+
+      How many tiles do you need?
+    hint: How many tiles fit along each wall?
+    a: |
+      48. Along 3 m fit 6 tiles and along 4 m fit 8, so 6 × 8 = 48.
+  pt:
+    title: Mosaicos
+    q: |
+      Uma sala mede 3 m por 4 m. Cobres o chão com mosaicos quadrados de 50 cm de lado.
+
+      De quantos mosaicos precisas?
+    hint: Quantos mosaicos cabem ao longo de cada parede?
+    a: |
+      48. Ao longo de 3 m cabem 6 e ao longo de 4 m cabem 8, por isso 6 × 8 = 48.
+
+- answer: [450]
+  en:
+    title: Fruit on the scales
+    q: |
+      An apple and a pear weigh 300 g together. The pear and a banana weigh 350 g. The apple and the banana weigh 250 g.
+
+      How many grams do all three fruits weigh together?
+    hint: Add all three weighings. How many times is each fruit counted?
+    a: |
+      450 g. Adding the three weighings gives 300 + 350 + 250 = 900 g, but each fruit is counted twice, so the total is 900 ÷ 2 = 450 g.
+  pt:
+    title: Fruta na balança
+    q: |
+      Uma maçã e uma pera pesam 300 g juntas. A pera e uma banana pesam 350 g. A maçã e a banana pesam 250 g.
+
+      Quantos gramas pesam as três frutas juntas?
+    hint: Soma as três pesagens. Quantas vezes conta cada fruta?
+    a: |
+      450 g. Somando as três pesagens dá 300 + 350 + 250 = 900 g, mas cada fruta conta duas vezes, por isso o total é 900 ÷ 2 = 450 g.
+
+- answer: [156]
+  en:
+    title: A day of chimes
+    q: |
+      A clock chimes once at 1 o'clock, twice at 2 o'clock, and so on up to 12 times at 12 o'clock. It only chimes on the hour.
+
+      How many times does it chime in a full day (24 hours)?
+    hint: Work out one 12-hour round first.
+    a: |
+      156. In 12 hours it chimes 1 + 2 + … + 12 = 78 times, and a day has two such rounds: 2 × 78 = 156.
+  pt:
+    title: Um dia de badaladas
+    q: |
+      Um relógio dá uma badalada à 1 hora, duas às 2 horas, e assim por diante até 12 badaladas às 12 horas. Só toca às horas certas.
+
+      Quantas badaladas dá num dia inteiro (24 horas)?
+    hint: Calcula primeiro uma volta de 12 horas.
+    a: |
+      156. Em 12 horas dá 1 + 2 + … + 12 = 78 badaladas, e um dia tem duas voltas: 2 × 78 = 156.
+
+- answer: [42]
+  en:
+    title: Open book
+    q: |
+      You open a book in the middle. The two page numbers you see add up to 85.
+
+      What is the number of the left-hand page?
+    hint: The two facing pages are consecutive numbers.
+    a: |
+      42. Two consecutive numbers adding up to 85 are 42 and 43, and the smaller one is on the left.
+  pt:
+    title: Livro aberto
+    q: |
+      Abres um livro a meio. Os números das duas páginas que vês somam 85.
+
+      Qual é o número da página da esquerda?
+    hint: As duas páginas lado a lado são números seguidos.
+    a: |
+      42. Dois números seguidos que somam 85 são 42 e 43, e o mais pequeno fica à esquerda.
+
+- en:
+    title: No umbrella
+    q: |
+      A man walks home in heavy rain with no umbrella and no hat. His clothes are soaked, yet not a single hair on his head gets wet.
+
+      How?
+    hint: Not a single hair…
+    a: |
+      He's bald.
+  pt:
+    title: Sem guarda-chuva
+    q: |
+      Um homem volta a pé para casa debaixo de chuva forte, sem guarda-chuva e sem chapéu. A roupa fica encharcada, mas nem um cabelo da cabeça se molha.
+
+      Como?
+    hint: Nem um cabelo…
+    a: |
+      É careca.
+
+- en:
+    title: One match
+    q: |
+      You walk into a cold, dark room with a single match. In the room there's a candle, an oil lamp and a fireplace with wood.
+
+      What do you light first?
+    hint: Don't think about which one gives the most heat.
+    a: |
+      The match.
+  pt:
+    title: Um fósforo
+    q: |
+      Entras numa sala fria e às escuras com um único fósforo. Na sala há uma vela, um candeeiro a óleo e uma lareira com lenha.
+
+      O que acendes primeiro?
+    hint: Não penses em qual aquece mais.
+    a: |
+      O fósforo.
+
+- answer: [4100]
+  en:
+    title: Quick addition
+    q: |
+      Add these up in your head, without writing anything down:
+
+      1000 + 40 + 1000 + 30 + 1000 + 20 + 1000 + 10
+
+      What's the total?
+    hint: Most people say 5000. Add the thousands and the tens separately.
+    a: |
+      4100. The thousands give 4000 and the tens give 40 + 30 + 20 + 10 = 100. The rhythm of the sum tricks many people into saying 5000.
+  pt:
+    title: Conta rápida
+    q: |
+      Soma de cabeça, sem escrever nada:
+
+      1000 + 40 + 1000 + 30 + 1000 + 20 + 1000 + 10
+
+      Quanto dá?
+    hint: Muita gente diz 5000. Soma os milhares e as dezenas à parte.
+    a: |
+      4100. Os milhares dão 4000 e as dezenas dão 40 + 30 + 20 + 10 = 100. O ritmo da conta engana muita gente, que diz 5000.
+
+- answer: [8]
+  en:
+    title: Seven daughters
+    q: |
+      A mother has 7 daughters, and each daughter has exactly one brother.
+
+      How many children does she have?
+    hint: Do the daughters share their brother?
+    a: |
+      8: seven daughters and one son, who is the brother of all of them.
+  pt:
+    title: Sete filhas
+    q: |
+      Uma mãe tem 7 filhas, e cada filha tem exatamente um irmão.
+
+      Quantos filhos tem ao todo?
+    hint: As filhas partilham o irmão?
+    a: |
+      8: sete filhas e um filho, que é irmão de todas.

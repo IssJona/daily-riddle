@@ -1132,3 +1132,580 @@
     hint: 2¹⁰ = 1024.
     a: |
       400. 2¹⁹ = 524 288 e 2²⁰ = 1 048 576, logo 20 duplicações × 20 min.
+
+- answer: [121.5]
+  tol: 1.5
+  en:
+    title: Rope pulled up
+    q: |
+      A rope is tied tightly round the Earth's equator (radius 6,371 km). You add 1 metre to its length. This time, instead of lifting it evenly all round, you grab it at one point and pull it straight up until it's taut again.
+
+      Roughly how high, in metres, can you lift that point?
+    hint: The rope leaves the ground along two tangents. If θ is the angle at the Earth's centre between your point and where a tangent touches, the extra length is 2R(tan θ − θ). For small θ, tan θ − θ ≈ θ³/3.
+    a: |
+      About 121 m (more than a 30-storey building).
+
+      The extra length is 2R(tan θ − θ) = 1 m. Using tan θ − θ ≈ θ³/3: θ³ ≈ 3/(2R) = 3/12,742,000, so θ ≈ 0.00617 rad. The height is R(1/cos θ − 1) ≈ Rθ²/2 ≈ 6,371,000 × 0.0000381 / 2 ≈ 121 m. Solving exactly gives 121.46 m.
+  pt:
+    title: Corda puxada para cima
+    q: |
+      Uma corda está bem esticada à volta do equador da Terra (raio 6371 km). Acrescentas 1 metro ao comprimento. Desta vez, em vez de a levantar por igual à volta toda, agarras num ponto e puxas a direito para cima até a corda ficar outra vez esticada.
+
+      Mais ou menos a que altura, em metros, consegues levantar esse ponto?
+    hint: A corda sai do chão por duas tangentes. Se θ é o ângulo no centro da Terra entre o teu ponto e o sítio onde uma tangente toca, o comprimento extra é 2R(tg θ − θ). Para θ pequeno, tg θ − θ ≈ θ³/3.
+    a: |
+      Cerca de 121 m (mais do que um prédio de 30 andares).
+
+      O comprimento extra é 2R(tg θ − θ) = 1 m. Usando tg θ − θ ≈ θ³/3: θ³ ≈ 3/(2R) = 3/12 742 000, logo θ ≈ 0,00617 rad. A altura é R(1/cos θ − 1) ≈ Rθ²/2 ≈ 6 371 000 × 0,0000381 / 2 ≈ 121 m. Resolvendo exatamente dá 121,46 m.
+
+- answer: [11.18, 11.180]
+  tol: 0.01
+  en:
+    title: Around the corner
+    q: |
+      A corridor 1 m wide meets a hall 8 m wide at a right angle. You want to carry a thin pole horizontally from the corridor into the hall, round the corner.
+
+      What is the longest pole that fits, in metres? (Two decimals.)
+    hint: The longest pole that fits is the shortest line that touches the inner corner and both outer walls. If the line makes angle θ with a wall, its length is 1/sin θ + 8/cos θ.
+    a: |
+      11.18 m. Minimising L(θ) = 1/sin θ + 8/cos θ gives tan³ θ = 1/8, so tan θ = ½. Then sin θ = 1/√5 and cos θ = 2/√5, and L = √5 + 8 × √5/2 = 5√5 ≈ 11.18. (In general the answer is (a^⅔ + b^⅔)^{3/2} = (1 + 4)^{3/2}.)
+  pt:
+    title: Na esquina
+    q: |
+      Um corredor com 1 m de largura encontra uma sala com 8 m de largura em ângulo reto. Queres levar uma vara fina na horizontal do corredor para a sala, a dobrar a esquina.
+
+      Qual é a vara mais comprida que passa, em metros? (Duas casas decimais.)
+    hint: A vara mais comprida que passa é a linha mais curta que toca no canto de dentro e nas duas paredes de fora. Se a linha faz um ângulo θ com uma parede, mede 1/sen θ + 8/cos θ.
+    a: |
+      11,18 m. Minimizar L(θ) = 1/sen θ + 8/cos θ dá tg³ θ = 1/8, logo tg θ = ½. Então sen θ = 1/√5 e cos θ = 2/√5, e L = √5 + 8 × √5/2 = 5√5 ≈ 11,18. (Em geral a resposta é (a^⅔ + b^⅔)^{3/2} = (1 + 4)^{3/2}.)
+
+- answer: [57]
+  en:
+    title: Three-colour cubes
+    q: |
+      You paint each face of a cube red, white or blue (you don't have to use all three colours). Two cubes count as the same if one can be turned to look exactly like the other.
+
+      How many different cubes can you make?
+    hint: A cube has 24 rotations. Count, for each rotation, how many colourings it leaves unchanged, then average (Burnside's lemma).
+    a: |
+      57. The 24 rotations: the identity fixes 3⁶ = 729 colourings; 6 quarter-turns about a face axis fix 3³ = 27 each; 3 half-turns about a face axis fix 3⁴ = 81 each; 8 turns about a corner axis fix 3² = 9 each; 6 half-turns about an edge axis fix 3³ = 27 each. Total 729 + 162 + 243 + 72 + 162 = 1368, and 1368 ÷ 24 = 57.
+  pt:
+    title: Cubos de três cores
+    q: |
+      Pintas cada face de um cubo de vermelho, branco ou azul (não tens de usar as três cores). Dois cubos contam como iguais se um puder ser rodado até ficar igual ao outro.
+
+      Quantos cubos diferentes consegues fazer?
+    hint: Um cubo tem 24 rotações. Conta, para cada rotação, quantas pinturas ficam iguais, e faz a média (lema de Burnside).
+    a: |
+      57. As 24 rotações: a identidade deixa 3⁶ = 729 pinturas iguais; 6 quartos de volta em torno de um eixo de faces deixam 3³ = 27 cada; 3 meias-voltas em torno de um eixo de faces deixam 3⁴ = 81 cada; 8 rotações em torno de um eixo de vértices deixam 3² = 9 cada; 6 meias-voltas em torno de um eixo de arestas deixam 3³ = 27 cada. Total 729 + 162 + 243 + 72 + 162 = 1368, e 1368 ÷ 24 = 57.
+
+- answer: [0.2893, 0.289]
+  tol: 0.001
+  en:
+    title: Landing on ten
+    q: |
+      You roll a die again and again, keeping a running total, and stop as soon as the total is 10 or more.
+
+      What is the probability that you stop on exactly 10? (Four decimals.)
+    hint: Let p(n) be the chance the running total ever equals n. Then p(n) is the average of p(n − 1), …, p(n − 6), with p(0) = 1.
+    a: |
+      ≈ 0.2893. To hit n, you must hit one of n − 1, …, n − 6 and then roll the exact difference (probability 1/6). So p(1) = 1/6 ≈ 0.1667, p(2) ≈ 0.1944, p(3) ≈ 0.2269, p(4) ≈ 0.2647, p(5) ≈ 0.3088, p(6) ≈ 0.3602, p(7) ≈ 0.2536, p(8) ≈ 0.2681, p(9) ≈ 0.2804, and p(10) = (p(4) + … + p(9))/6 ≈ 0.2893. (For large n it settles at 2/7 ≈ 0.2857.)
+  pt:
+    title: Cair no dez
+    q: |
+      Lanças um dado vezes sem conta, vais somando, e paras assim que o total for 10 ou mais.
+
+      Qual é a probabilidade de parares exatamente no 10? (Quatro casas decimais.)
+    hint: Seja p(n) a probabilidade de o total passar alguma vez por n. Então p(n) é a média de p(n − 1), …, p(n − 6), com p(0) = 1.
+    a: |
+      ≈ 0,2893. Para chegar a n, tens de passar por um de n − 1, …, n − 6 e depois tirar a diferença exata (probabilidade 1/6). Assim p(1) = 1/6 ≈ 0,1667, p(2) ≈ 0,1944, p(3) ≈ 0,2269, p(4) ≈ 0,2647, p(5) ≈ 0,3088, p(6) ≈ 0,3602, p(7) ≈ 0,2536, p(8) ≈ 0,2681, p(9) ≈ 0,2804, e p(10) = (p(4) + … + p(9))/6 ≈ 0,2893. (Para n grande estabiliza em 2/7 ≈ 0,2857.)
+
+- answer: [143]
+  en:
+    title: Swapped hands
+    q: |
+      At some moments, if you swapped the hour and minute hands of a clock, they would still show a real time (for example at 12:00, when they overlap). At most moments they wouldn't: the hour hand would be in the wrong place for the minutes shown.
+
+      In the 12 hours starting at 12:00, how many such moments are there?
+    hint: Measure time t in minutes after 12:00. The hour hand is at 0.5t degrees and the minute hand at 6t. The hour hand's position alone fixes the time.
+    a: |
+      143. After swapping, the hour hand would be at 6t degrees, which means a time of t′ = 12t minutes (mod 720). At that time the minute hand would be at 6 × 12t = 72t degrees, and that has to equal 0.5t (mod 360). So 71.5t is a multiple of 360, i.e. t = 720k/143 for k = 0, 1, …, 142: 143 moments (including the 11 overlaps).
+  pt:
+    title: Ponteiros trocados
+    q: |
+      Em certos momentos, se trocasses o ponteiro das horas com o dos minutos, o relógio continuaria a mostrar uma hora real (por exemplo às 12h00, quando estão sobrepostos). Na maior parte dos momentos não: o ponteiro das horas ficaria no sítio errado para os minutos mostrados.
+
+      Nas 12 horas a partir das 12h00, quantos momentos destes há?
+    hint: Mede o tempo t em minutos depois das 12h00. O ponteiro das horas está a 0,5t graus e o dos minutos a 6t. A posição do ponteiro das horas, só por si, determina a hora.
+    a: |
+      143. Depois da troca, o ponteiro das horas ficaria a 6t graus, o que corresponde à hora t′ = 12t minutos (mod 720). Nessa hora o ponteiro dos minutos estaria a 6 × 12t = 72t graus, e isso tem de ser igual a 0,5t (mod 360). Logo 71,5t é múltiplo de 360, ou seja, t = 720k/143 para k = 0, 1, …, 142: 143 momentos (incluindo as 11 sobreposições).
+
+- answer: [3.7747, 3.775]
+  tol: 0.001
+  en:
+    title: First repeat
+    q: |
+      You roll a die until some number comes up for the second time (it doesn't have to be the previous roll).
+
+      On average, how many rolls does it take? (Four decimals.)
+    hint: The expected number of rolls is the sum, over k = 0, 1, 2, …, of the probability that the first k rolls are all different.
+    a: |
+      ≈ 3.7747. The chance that the first k rolls are all different is 1, 1, 5/6, 5/6 × 4/6, … for k = 0, 1, 2, 3, … Adding them: 1 + 1 + 0.8333 + 0.5556 + 0.2778 + 0.0926 + 0.0154 = 3.7747 (after 7 rolls a repeat is certain).
+  pt:
+    title: Primeira repetição
+    q: |
+      Lanças um dado até algum número sair pela segunda vez (não tem de ser o lançamento anterior).
+
+      Em média, quantos lançamentos são precisos? (Quatro casas decimais.)
+    hint: O número esperado de lançamentos é a soma, para k = 0, 1, 2, …, da probabilidade de os primeiros k lançamentos serem todos diferentes.
+    a: |
+      ≈ 3,7747. A probabilidade de os primeiros k lançamentos serem todos diferentes é 1, 1, 5/6, 5/6 × 4/6, … para k = 0, 1, 2, 3, … Somando: 1 + 1 + 0,8333 + 0,5556 + 0,2778 + 0,0926 + 0,0154 = 3,7747 (ao 7.º lançamento a repetição é certa).
+
+- answer: [19]
+  en:
+    title: Perimeter thirty
+    q: |
+      How many different triangles have whole-number side lengths and a perimeter of exactly 30? (Triangles with the same three side lengths in a different order count once.)
+    hint: Write the sides as a ≤ b ≤ c. The triangle inequality says a + b > c, so c < 15. Count case by case for c.
+    a: |
+      19. With a ≤ b ≤ c and a + b = 30 − c > c, the longest side c is 10 to 14. c = 10: (10, 10) → 1. c = 11: b = 10 or 11 → 2. c = 12: b = 9 to 12 → 4. c = 13: b = 9 to 13 → 5. c = 14: b = 8 to 14 → 7. Total 1 + 2 + 4 + 5 + 7 = 19.
+  pt:
+    title: Perímetro trinta
+    q: |
+      Quantos triângulos diferentes têm lados com comprimentos inteiros e perímetro exatamente 30? (Triângulos com os mesmos três lados por outra ordem contam uma vez.)
+    hint: Escreve os lados como a ≤ b ≤ c. A desigualdade triangular diz que a + b > c, logo c < 15. Conta caso a caso para c.
+    a: |
+      19. Com a ≤ b ≤ c e a + b = 30 − c > c, o lado maior c vai de 10 a 14. c = 10: (10, 10) → 1. c = 11: b = 10 ou 11 → 2. c = 12: b de 9 a 12 → 4. c = 13: b de 9 a 13 → 5. c = 14: b de 8 a 14 → 7. Total 1 + 2 + 4 + 5 + 7 = 19.
+
+- answer: [50]
+  en:
+    title: Tilted squares
+    q: |
+      25 dots form a 5 × 5 square grid. How many squares have all four corners on dots? Count tilted squares too, not just ones lined up with the grid.
+    hint: Every tilted square sits snugly inside an upright square. An upright k × k box holds exactly k squares whose corners touch its sides.
+    a: |
+      50. An upright k × k box (k = 1 to 4) contains k squares with a corner on each side (the box itself plus k − 1 tilted ones), and there are (5 − k)² positions for the box. So the total is 1 × 16 + 2 × 9 + 3 × 4 + 4 × 1 = 16 + 18 + 12 + 4 = 50.
+  pt:
+    title: Quadrados inclinados
+    q: |
+      25 pontos formam uma grelha quadrada 5 × 5. Quantos quadrados têm os quatro vértices em pontos? Conta também os quadrados inclinados, não só os alinhados com a grelha.
+    hint: Cada quadrado inclinado cabe à justa dentro de um quadrado direito. Uma caixa direita k × k tem exatamente k quadrados com vértices nos lados dela.
+    a: |
+      50. Uma caixa direita k × k (k de 1 a 4) contém k quadrados com um vértice em cada lado (a própria caixa e mais k − 1 inclinados), e há (5 − k)² posições para a caixa. O total é 1 × 16 + 2 × 9 + 3 × 4 + 4 × 1 = 16 + 18 + 12 + 4 = 50.
+
+- answer: [0.219, 0.2190, 0.2189]
+  tol: 0.001
+  en:
+    title: Closer to the centre
+    q: |
+      You pick a random point inside a square.
+
+      What is the probability that it's closer to the centre of the square than to the nearest edge? (Four decimals.)
+    hint: Split the square into 4 triangles, one per edge. Within each, the points equally far from the centre and the edge lie on a parabola.
+    a: |
+      (4√2 − 5)/3 ≈ 0.2190. Put the centre at (0, 0) in a unit square. In the triangle next to the bottom edge y = −½, a point is closer to the centre if x² + y² < (y + ½)², i.e. y > x² − ¼. This parabola meets the triangle's sides y = −|x| at |x| = a = (√2 − 1)/2. The area in this triangle is 2∫₀ᵃ (¼ − x − x²) dx = 2(a/4 − a²/2 − a³/3) ≈ 0.05474. Four triangles give ≈ 0.2190.
+  pt:
+    title: Mais perto do centro
+    q: |
+      Escolhes um ponto ao acaso dentro de um quadrado.
+
+      Qual é a probabilidade de ele estar mais perto do centro do quadrado do que do lado mais próximo? (Quatro casas decimais.)
+    hint: Divide o quadrado em 4 triângulos, um por lado. Em cada um, os pontos à mesma distância do centro e do lado formam uma parábola.
+    a: |
+      (4√2 − 5)/3 ≈ 0,2190. Põe o centro em (0, 0) num quadrado de lado 1. No triângulo junto ao lado de baixo y = −½, um ponto está mais perto do centro se x² + y² < (y + ½)², ou seja, y > x² − ¼. Esta parábola encontra os lados do triângulo y = −|x| em |x| = a = (√2 − 1)/2. A área neste triângulo é 2∫₀ᵃ (¼ − x − x²) dx = 2(a/4 − a²/2 − a³/3) ≈ 0,05474. Os quatro triângulos dão ≈ 0,2190.
+
+- answer: [4]
+  en:
+    title: Last non-zero digit
+    q: |
+      20! = 20 × 19 × … × 2 × 1 ends in a string of zeros.
+
+      What is the last digit before those zeros?
+    hint: Remove the factors 5 and the same number of factors 2, then work with the last digit only.
+    a: |
+      4. Strip out every factor 2 and 5: 20! = 2¹⁸ × 5⁴ × (the rest). With all 2s and 5s removed, the numbers 1 to 20 end in 1, 1, 3, 1, 1, 3, 7, 1, 9, 1, 1, 3, 3, 7, 3, 1, 7, 9, 9, 1, and their product ends in 1. Four of the 2s pair with the four 5s to make the 4 zeros; the remaining 2¹⁴ = 16384 ends in 4. So the last non-zero digit is 1 × 4 = 4 (indeed 20! = 2,432,902,008,176,640,000).
+  pt:
+    title: Último algarismo não nulo
+    q: |
+      20! = 20 × 19 × … × 2 × 1 acaba numa série de zeros.
+
+      Qual é o último algarismo antes desses zeros?
+    hint: Tira os fatores 5 e o mesmo número de fatores 2, e depois trabalha só com o último algarismo.
+    a: |
+      4. Tira todos os fatores 2 e 5: 20! = 2¹⁸ × 5⁴ × (o resto). Sem os 2 e os 5, os números de 1 a 20 acabam em 1, 1, 3, 1, 1, 3, 7, 1, 9, 1, 1, 3, 3, 7, 3, 1, 7, 9, 9, 1, e o produto deles acaba em 1. Quatro dos 2 juntam-se aos quatro 5 e fazem os 4 zeros; o 2¹⁴ = 16384 que sobra acaba em 4. Logo o último algarismo não nulo é 1 × 4 = 4 (de facto 20! = 2 432 902 008 176 640 000).
+
+- answer: [1170]
+  en:
+    title: Divisors of 360 added
+    q: |
+      What is the sum of all the positive divisors of 360 (including 1 and 360)?
+    hint: 360 = 2³ × 3² × 5. Every divisor is one term of (1 + 2 + 4 + 8)(1 + 3 + 9)(1 + 5) multiplied out.
+    a: |
+      1170. Since 360 = 2³ × 3² × 5, expanding (1 + 2 + 4 + 8)(1 + 3 + 9)(1 + 5) produces every divisor exactly once. So the sum is 15 × 13 × 6 = 1170.
+  pt:
+    title: Divisores de 360 somados
+    q: |
+      Quanto é a soma de todos os divisores positivos de 360 (incluindo 1 e 360)?
+    hint: 360 = 2³ × 3² × 5. Cada divisor é uma parcela de (1 + 2 + 4 + 8)(1 + 3 + 9)(1 + 5) desenvolvido.
+    a: |
+      1170. Como 360 = 2³ × 3² × 5, desenvolver (1 + 2 + 4 + 8)(1 + 3 + 9)(1 + 5) dá cada divisor exatamente uma vez. Por isso a soma é 15 × 13 × 6 = 1170.
+
+- answer: [0.7102, 0.710]
+  tol: 0.001
+  en:
+    title: Best of seven
+    q: |
+      Two teams play a best-of-seven series: the first to win 4 games wins. Team A wins each game with probability 0.6, independently.
+
+      What is the probability that team A wins the series? (Four decimals.)
+    hint: Imagine all 7 games are always played. Or: A wins the 4th game it needs after losing exactly k of the earlier ones, for k = 0 to 3.
+    a: |
+      ≈ 0.7102. A's 4th win can come in game 4, 5, 6 or 7, after k = 0, 1, 2 or 3 losses. The probability is 0.6⁴ × (1 + 4 × 0.4 + 10 × 0.4² + 20 × 0.4³) = 0.1296 × (1 + 1.6 + 1.6 + 1.28) = 0.1296 × 5.48 ≈ 0.7102. (The coefficients 1, 4, 10, 20 count where the losses can go.)
+  pt:
+    title: À melhor de sete
+    q: |
+      Duas equipas jogam uma eliminatória à melhor de sete: a primeira a ganhar 4 jogos ganha. A equipa A ganha cada jogo com probabilidade 0,6, de forma independente.
+
+      Qual é a probabilidade de a equipa A ganhar a eliminatória? (Quatro casas decimais.)
+    hint: A ganha o 4.º jogo de que precisa depois de perder exatamente k dos anteriores, com k de 0 a 3.
+    a: |
+      ≈ 0,7102. A 4.ª vitória do A pode ser no jogo 4, 5, 6 ou 7, depois de k = 0, 1, 2 ou 3 derrotas. A probabilidade é 0,6⁴ × (1 + 4 × 0,4 + 10 × 0,4² + 20 × 0,4³) = 0,1296 × (1 + 1,6 + 1,6 + 1,28) = 0,1296 × 5,48 ≈ 0,7102. (Os coeficientes 1, 4, 10, 20 contam onde podem ficar as derrotas.)
+
+- answer: [497]
+  en:
+    title: Zeros in base twelve
+    q: |
+      Written in base 12, how many zeros are at the end of 1000! (1000 × 999 × … × 1)?
+    hint: A zero at the end in base 12 is a factor 12 = 2² × 3. Count the 2s and the 3s in 1000!.
+    a: |
+      497. Factors of 2: 500 + 250 + 125 + 62 + 31 + 15 + 7 + 3 + 1 = 994, which makes 497 pairs (2²). Factors of 3: 333 + 111 + 37 + 12 + 4 + 1 = 498. Each 12 needs one pair of 2s and one 3, so there are min(497, 498) = 497 zeros.
+  pt:
+    title: Zeros em base doze
+    q: |
+      Escrito em base 12, com quantos zeros acaba 1000! (1000 × 999 × … × 1)?
+    hint: Um zero no fim em base 12 é um fator 12 = 2² × 3. Conta os fatores 2 e 3 de 1000!.
+    a: |
+      497. Fatores 2: 500 + 250 + 125 + 62 + 31 + 15 + 7 + 3 + 1 = 994, ou seja, 497 pares (2²). Fatores 3: 333 + 111 + 37 + 12 + 4 + 1 = 498. Cada 12 precisa de um par de 2 e de um 3, por isso há min(497, 498) = 497 zeros.
+
+- answer: [113.1, 113.10]
+  tol: 0.05
+  en:
+    title: Napkin ring
+    q: |
+      A cylindrical hole is drilled straight through the centre of a solid sphere. What's left is a ring, and it is exactly 6 cm tall. You are not told the size of the sphere.
+
+      What is the volume of the ring, in cm³? (One decimal.)
+    hint: Slice the ring horizontally at height y. If the sphere's radius is R and the hole's radius r, then R² − r² = 9. What is the area of the slice?
+    a: |
+      36π ≈ 113.1 cm³, whatever the size of the sphere. The slice at height y (−3 to 3) is a ring with outer radius² = R² − y² and inner radius² = r², so its area is π(R² − y² − r²) = π(9 − y²). Adding up the slices: π∫₋₃³ (9 − y²) dy = π(54 − 18) = 36π.
+  pt:
+    title: Argola de guardanapo
+    q: |
+      Faz-se um furo cilíndrico a direito pelo centro de uma esfera maciça. O que sobra é uma argola com exatamente 6 cm de altura. Não sabes o tamanho da esfera.
+
+      Qual é o volume da argola, em cm³? (Uma casa decimal.)
+    hint: Corta a argola às fatias horizontais à altura y. Se o raio da esfera é R e o do furo r, então R² − r² = 9. Qual é a área de cada fatia?
+    a: |
+      36π ≈ 113,1 cm³, seja qual for o tamanho da esfera. A fatia à altura y (de −3 a 3) é uma coroa com raio exterior² = R² − y² e raio interior² = r², por isso a área é π(R² − y² − r²) = π(9 − y²). Somando as fatias: π∫₋₃³ (9 − y²) dy = π(54 − 18) = 36π.
+
+- answer: [4]
+  en:
+    title: Hypotenuse 65
+    q: |
+      How many right-angled triangles with whole-number sides have a hypotenuse of exactly 65? (Count each triangle once, whichever leg you name first.)
+    hint: 65 = 5 × 13, and both 5 and 13 are sums of two squares. Scaled copies of 3-4-5 and 5-12-13 count too.
+    a: |
+      4: 16-63-65, 25-60-65, 33-56-65 and 39-52-65. Two are scaled-up triangles (13 × 3-4-5 = 39-52-65 and 5 × 5-12-13 = 25-60-65), and two are primitive, from 65 = 1² + 8² = 4² + 7²: (8² − 1², 2 × 8 × 1) = (63, 16) and (7² − 4², 2 × 7 × 4) = (33, 56).
+  pt:
+    title: Hipotenusa 65
+    q: |
+      Quantos triângulos retângulos com lados inteiros têm hipotenusa exatamente 65? (Conta cada triângulo uma vez, seja qual for o cateto que dizes primeiro.)
+    hint: 65 = 5 × 13, e tanto 5 como 13 são somas de dois quadrados. Cópias ampliadas de 3-4-5 e 5-12-13 também contam.
+    a: |
+      4: 16-63-65, 25-60-65, 33-56-65 e 39-52-65. Dois são triângulos ampliados (13 × 3-4-5 = 39-52-65 e 5 × 5-12-13 = 25-60-65), e dois são primitivos, de 65 = 1² + 8² = 4² + 7²: (8² − 1², 2 × 8 × 1) = (63, 16) e (7² − 4², 2 × 7 × 4) = (33, 56).
+
+- answer: [10.6]
+  tol: 0.01
+  en:
+    title: Waiting for an ace
+    q: |
+      You turn over the cards of a well-shuffled 52-card deck one at a time.
+
+      On average, in which position does the first ace appear? (Give a decimal.)
+    hint: The 4 aces split the other 48 cards into 5 groups (before the first ace, between aces, after the last). By symmetry each group has the same average size.
+    a: |
+      10.6. The 48 non-aces fall into 5 gaps around the 4 aces, and by symmetry each gap holds 48/5 = 9.6 cards on average. The first ace comes right after the first gap: position 9.6 + 1 = 10.6.
+  pt:
+    title: À espera de um ás
+    q: |
+      Viras as cartas de um baralho de 52 bem baralhado, uma de cada vez.
+
+      Em média, em que posição aparece o primeiro ás? (Dá um decimal.)
+    hint: Os 4 ases dividem as outras 48 cartas em 5 grupos (antes do primeiro ás, entre ases, depois do último). Por simetria, cada grupo tem o mesmo tamanho médio.
+    a: |
+      10,6. As 48 cartas que não são ases ficam em 5 espaços à volta dos 4 ases, e por simetria cada espaço tem em média 48/5 = 9,6 cartas. O primeiro ás vem logo a seguir ao primeiro espaço: posição 9,6 + 1 = 10,6.
+
+- answer: [524]
+  en:
+    title: Road closed
+    q: |
+      A city is a 6 × 6 grid of blocks. You walk from the bottom-left corner to the top-right corner along the streets, always going right or up. The crossroads in the exact centre of the city is closed.
+
+      How many different routes can you take?
+    hint: Count all routes, then subtract the ones through the centre.
+    a: |
+      524. All routes: choose which 6 of the 12 steps go right: C(12, 6) = 924. Routes through the centre: C(6, 3) ways to get there × C(6, 3) ways to continue = 20 × 20 = 400. So 924 − 400 = 524.
+  pt:
+    title: Cruzamento fechado
+    q: |
+      Uma cidade é uma grelha de 6 × 6 quarteirões. Vais a pé do canto de baixo à esquerda para o canto de cima à direita pelas ruas, sempre para a direita ou para cima. O cruzamento mesmo no centro da cidade está fechado.
+
+      Quantos caminhos diferentes podes fazer?
+    hint: Conta todos os caminhos e tira os que passam pelo centro.
+    a: |
+      524. Todos os caminhos: escolher quais dos 12 passos vão para a direita: C(12, 6) = 924. Caminhos pelo centro: C(6, 3) maneiras de lá chegar × C(6, 3) de continuar = 20 × 20 = 400. Logo 924 − 400 = 524.
+
+- answer: [204]
+  en:
+    title: The house in the middle
+    q: |
+      The houses on one side of a street are numbered 1, 2, 3, … up to the last one. There are more than 50 and fewer than 500 houses. My house number is such that the numbers of all the houses before mine add up to exactly the same as the numbers of all the houses after mine.
+
+      What is my house number?
+    hint: If my number is x and there are n houses, then (x − 1)x/2 = n(n + 1)/2 − x(x + 1)/2. Simplify to 2x² = n(n + 1).
+    a: |
+      204 (on a street of 288 houses). The condition simplifies to 2x² = n(n + 1). Small solutions are (x, n) = (1, 1), (6, 8), (35, 49), (204, 288), (1189, 1681)… Only n = 288 is between 50 and 500. Check: 1 + … + 203 = 20,706 and 205 + … + 288 = 41,616 − 20,910 = 20,706.
+  pt:
+    title: A casa do meio
+    q: |
+      As casas de um lado de uma rua estão numeradas 1, 2, 3, … até à última. Há mais de 50 e menos de 500 casas. O número da minha casa é tal que os números de todas as casas antes da minha somam exatamente o mesmo que os de todas as casas depois da minha.
+
+      Qual é o número da minha casa?
+    hint: Se o meu número é x e há n casas, então (x − 1)x/2 = n(n + 1)/2 − x(x + 1)/2. Simplifica até 2x² = n(n + 1).
+    a: |
+      204 (numa rua com 288 casas). A condição simplifica para 2x² = n(n + 1). As soluções pequenas são (x, n) = (1, 1), (6, 8), (35, 49), (204, 288), (1189, 1681)… Só n = 288 fica entre 50 e 500. Confirma: 1 + … + 203 = 20 706 e 205 + … + 288 = 41 616 − 20 910 = 20 706.
+
+- answer: [1.2284, 1.228]
+  tol: 0.001
+  en:
+    title: Two overlapping coins
+    q: |
+      Two circles of radius 1 overlap, and the centre of each lies exactly on the edge of the other.
+
+      What is the area of the region they share? (Four decimals.)
+    hint: The shared region is two circular segments. Each is a 120° sector minus a triangle.
+    a: |
+      2π/3 − √3/2 ≈ 1.2284. The two crossing points and one centre form an angle of 120° at that centre. The segment of one circle is the 120° sector (π/3) minus the triangle (½ × 1 × 1 × sin 120° = √3/4). Two such segments: 2(π/3 − √3/4) = 2π/3 − √3/2.
+  pt:
+    title: Duas moedas sobrepostas
+    q: |
+      Dois círculos de raio 1 sobrepõem-se, e o centro de cada um fica exatamente na borda do outro.
+
+      Qual é a área da região comum? (Quatro casas decimais.)
+    hint: A região comum são dois segmentos circulares. Cada um é um setor de 120° menos um triângulo.
+    a: |
+      2π/3 − √3/2 ≈ 1,2284. Os dois pontos de cruzamento e um dos centros fazem um ângulo de 120° nesse centro. O segmento de um círculo é o setor de 120° (π/3) menos o triângulo (½ × 1 × 1 × sen 120° = √3/4). Dois segmentos: 2(π/3 − √3/4) = 2π/3 − √3/2.
+
+- answer: [25.456, 25.46]
+  tol: 0.01
+  en:
+    title: Pyramid of six
+    q: |
+      A regular tetrahedron (a pyramid made of 4 equilateral triangles) has edges 6 cm long.
+
+      What is its volume, in cm³? (Two decimals.)
+    hint: Volume = ⅓ × base area × height. The apex is above the centre of the base, at distance 6/√3 from each base corner.
+    a: |
+      ≈ 25.46 cm³. The base area is (√3/4) × 36 = 9√3. The centre of the base is 6/√3 = 2√3 from each corner, so the height is √(36 − 12) = √24 = 2√6. Volume = ⅓ × 9√3 × 2√6 = 6√18 = 18√2 ≈ 25.456.
+  pt:
+    title: Pirâmide de seis
+    q: |
+      Um tetraedro regular (uma pirâmide feita de 4 triângulos equiláteros) tem arestas de 6 cm.
+
+      Qual é o seu volume, em cm³? (Duas casas decimais.)
+    hint: Volume = ⅓ × área da base × altura. O vértice de cima fica por cima do centro da base, a 6/√3 de cada canto da base.
+    a: |
+      ≈ 25,46 cm³. A área da base é (√3/4) × 36 = 9√3. O centro da base está a 6/√3 = 2√3 de cada canto, por isso a altura é √(36 − 12) = √24 = 2√6. Volume = ⅓ × 9√3 × 2√6 = 6√18 = 18√2 ≈ 25,456.
+
+- answer: [2.718, 2.7183]
+  tol: 0.001
+  en:
+    title: Adding random numbers
+    q: |
+      You pick random numbers between 0 and 1, one after another, and keep adding them up. You stop as soon as the total is more than 1.
+
+      On average, how many numbers do you pick? (Three decimals.)
+    hint: The chance that the first n numbers add up to less than 1 is 1/n! (a corner of the n-dimensional cube).
+    a: |
+      e ≈ 2.718. You need more than n numbers exactly when the first n add up to less than 1, which has probability 1/n!. The expected count is the sum of these probabilities for n = 0, 1, 2, …: 1 + 1 + 1/2 + 1/6 + 1/24 + … = e.
+  pt:
+    title: Somar números ao acaso
+    q: |
+      Escolhes números ao acaso entre 0 e 1, um a seguir ao outro, e vais somando. Paras assim que o total passa de 1.
+
+      Em média, quantos números escolhes? (Três casas decimais.)
+    hint: A probabilidade de os primeiros n números somarem menos de 1 é 1/n! (um canto do cubo de n dimensões).
+    a: |
+      e ≈ 2,718. Precisas de mais de n números exatamente quando os primeiros n somam menos de 1, o que tem probabilidade 1/n!. O número esperado é a soma destas probabilidades para n = 0, 1, 2, …: 1 + 1 + 1/2 + 1/6 + 1/24 + … = e.
+
+- answer: [34650]
+  en:
+    title: Mississippi
+    q: |
+      How many different ways can you arrange the letters of the word MISSISSIPPI? (Arrangements that look the same count once.)
+    hint: 11 letters, but the S's, I's and P's are repeated: 4 S, 4 I, 2 P.
+    a: |
+      34,650. There are 11! orders of 11 letters, but swapping identical letters gives the same word, so divide by 4! for the S's, 4! for the I's and 2! for the P's: 39,916,800 ÷ (24 × 24 × 2) = 34,650.
+  pt:
+    title: Mississippi
+    q: |
+      De quantas maneiras diferentes podes arrumar as letras da palavra MISSISSIPPI? (Arrumações que ficam iguais contam uma vez.)
+    hint: 11 letras, mas os S, os I e os P repetem-se: 4 S, 4 I, 2 P.
+    a: |
+      34 650. Há 11! ordens para 11 letras, mas trocar letras iguais dá a mesma palavra, por isso divide-se por 4! pelos S, 4! pelos I e 2! pelos P: 39 916 800 ÷ (24 × 24 × 2) = 34 650.
+
+- answer: [0.3412, 0.341]
+  tol: 0.001
+  en:
+    title: An ace in five
+    q: |
+      You're dealt 5 cards from a well-shuffled 52-card deck.
+
+      What is the probability that you get at least one ace? (Four decimals.)
+    hint: Work out the chance of no ace at all: all 5 cards from the 48 non-aces.
+    a: |
+      ≈ 0.3412. No ace: C(48, 5)/C(52, 5) = 1,712,304/2,598,960 ≈ 0.6588 (or 48/52 × 47/51 × 46/50 × 45/49 × 44/48). So at least one ace: 1 − 0.6588 ≈ 0.3412.
+  pt:
+    title: Um ás em cinco
+    q: |
+      Recebes 5 cartas de um baralho de 52 bem baralhado.
+
+      Qual é a probabilidade de teres pelo menos um ás? (Quatro casas decimais.)
+    hint: Calcula a probabilidade de não haver nenhum ás: as 5 cartas todas das 48 que não são ases.
+    a: |
+      ≈ 0,3412. Nenhum ás: C(48, 5)/C(52, 5) = 1 712 304/2 598 960 ≈ 0,6588 (ou 48/52 × 47/51 × 46/50 × 45/49 × 44/48). Logo, pelo menos um ás: 1 − 0,6588 ≈ 0,3412.
+
+- answer: [266]
+  en:
+    title: Not 2, 3 or 5
+    q: |
+      How many whole numbers from 1 to 1000 are divisible by none of 2, 3 and 5?
+    hint: Inclusion-exclusion: subtract the multiples of 2, 3 and 5, add back multiples of 6, 10 and 15, subtract multiples of 30.
+    a: |
+      266. Multiples: of 2: 500, of 3: 333, of 5: 200; of 6: 166, of 10: 100, of 15: 66; of 30: 33. Divisible by at least one: 500 + 333 + 200 − 166 − 100 − 66 + 33 = 734. So 1000 − 734 = 266.
+  pt:
+    title: Nem 2, nem 3, nem 5
+    q: |
+      Quantos números inteiros de 1 a 1000 não são divisíveis nem por 2, nem por 3, nem por 5?
+    hint: Inclusão-exclusão: tira os múltiplos de 2, 3 e 5, volta a pôr os de 6, 10 e 15, tira os de 30.
+    a: |
+      266. Múltiplos: de 2: 500, de 3: 333, de 5: 200; de 6: 166, de 10: 100, de 15: 66; de 30: 33. Divisíveis por pelo menos um: 500 + 333 + 200 − 166 − 100 − 66 + 33 = 734. Logo 1000 − 734 = 266.
+
+- answer: [140]
+  en:
+    title: Bouncing ball
+    q: |
+      A ball is dropped from a height of 20 m. Each time it hits the ground it bounces back up to ¾ of the height it fell from, and it keeps bouncing for ever.
+
+      What is the total distance it travels, in metres?
+    hint: After the first fall, every bounce is an up and a down of the same height: 15, 11.25, … Sum a geometric series.
+    a: |
+      140 m. The first fall is 20 m. Then the bounce heights are 15, 15 × ¾, 15 × (¾)², …, which add up to 15 ÷ (1 − ¾) = 60 m. Each is travelled twice (up and down): 120 m. Total 20 + 120 = 140 m.
+  pt:
+    title: Bola a saltar
+    q: |
+      Deixa-se cair uma bola de 20 m de altura. Sempre que bate no chão, ressalta até ¾ da altura de onde caiu, e continua a saltar para sempre.
+
+      Que distância total percorre, em metros?
+    hint: Depois da primeira queda, cada salto é uma subida e uma descida da mesma altura: 15, 11,25, … Soma uma série geométrica.
+    a: |
+      140 m. A primeira queda tem 20 m. Depois as alturas dos saltos são 15, 15 × ¾, 15 × (¾)², …, que somam 15 ÷ (1 − ¾) = 60 m. Cada uma é percorrida duas vezes (subida e descida): 120 m. Total 20 + 120 = 140 m.
+
+- answer: [42]
+  en:
+    title: Partitions of ten
+    q: |
+      In how many ways can you write 10 as a sum of positive whole numbers, if the order doesn't matter? (For example, 3 + 3 + 4 and 4 + 3 + 3 are the same; 10 on its own counts as one way.)
+    hint: Count by the largest part: sums of 10 whose biggest part is 10, 9, 8, … Write p(n, k) for the ways to write n using parts no bigger than k.
+    a: |
+      42. Sorting by largest part k: k = 10: 1, 9: 1, 8: 2, 7: 3, 6: 5, 5: 7, 4: 9, 3: 8, 2: 5, 1: 1. Each count is the number of ways to write the remainder 10 − k using parts no bigger than k. Total: 1 + 1 + 2 + 3 + 5 + 7 + 9 + 8 + 5 + 1 = 42.
+  pt:
+    title: Partições de dez
+    q: |
+      De quantas maneiras podes escrever 10 como soma de números inteiros positivos, sem contar a ordem? (Por exemplo, 3 + 3 + 4 e 4 + 3 + 3 são iguais; o 10 sozinho conta como uma maneira.)
+    hint: Conta pela parcela maior: somas que dão 10 cuja maior parcela é 10, 9, 8, … Escreve p(n, k) para as maneiras de escrever n com parcelas não maiores do que k.
+    a: |
+      42. Pela maior parcela k: k = 10: 1, 9: 1, 8: 2, 7: 3, 6: 5, 5: 7, 4: 9, 3: 8, 2: 5, 1: 1. Cada número conta as maneiras de escrever o resto 10 − k com parcelas não maiores do que k. Total: 1 + 1 + 2 + 3 + 5 + 7 + 9 + 8 + 5 + 1 = 42.
+
+- answer: [0.8571, 0.857]
+  tol: 0.001
+  en:
+    title: Cube triangles
+    q: |
+      You pick 3 of the 8 corners of a cube at random and join them to form a triangle.
+
+      What is the probability that the triangle has a right angle? (Four decimals.)
+    hint: Count the triangles that are NOT right-angled. The possible side lengths (edge 1) are 1, √2 and √3.
+    a: |
+      6/7 ≈ 0.8571. There are C(8, 3) = 56 triangles. The only ones without a right angle are equilateral with sides √2 (three face diagonals): one for each corner, made by its three diagonal neighbours on the faces, so 8. All the others are right-angled (sides 1, 1, √2 on a face, or 1, √2, √3 through the cube). So 48/56 = 6/7.
+  pt:
+    title: Triângulos no cubo
+    q: |
+      Escolhes 3 dos 8 vértices de um cubo ao acaso e unes-nos para formar um triângulo.
+
+      Qual é a probabilidade de o triângulo ter um ângulo reto? (Quatro casas decimais.)
+    hint: Conta os triângulos que NÃO são retângulos. Os comprimentos possíveis dos lados (aresta 1) são 1, √2 e √3.
+    a: |
+      6/7 ≈ 0,8571. Há C(8, 3) = 56 triângulos. Os únicos sem ângulo reto são equiláteros de lado √2 (três diagonais de faces): um por cada vértice, formado pelos seus três vizinhos em diagonal nas faces, ou seja, 8. Todos os outros são retângulos (lados 1, 1, √2 numa face, ou 1, √2, √3 através do cubo). Logo 48/56 = 6/7.
+
+- answer: [4502]
+  en:
+    title: A square starting 2026
+    q: |
+      What is the smallest whole number whose square starts with the digits 2026? (The square may have any number of digits after that.)
+    hint: You need n² between 2026 × 10ᵏ and 2027 × 10ᵏ for some k. Take square roots and look for a whole number in between, trying k = 0, 1, 2, …
+    a: |
+      4502 (4502² = 20,268,004). For k = 0 to 3 the interval of square roots contains no whole number: √2026–√2027 ≈ 45.011–45.022, √20260–√20270 ≈ 142.34–142.37, √202600–√202700 ≈ 450.11–450.22, √2026000–√2027000 ≈ 1423.4–1423.7. For k = 4: √20,260,000–√20,270,000 ≈ 4501.1–4502.2, which contains 4502.
+  pt:
+    title: Um quadrado que começa por 2026
+    q: |
+      Qual é o menor número inteiro cujo quadrado começa pelos algarismos 2026? (O quadrado pode ter quaisquer algarismos depois disso.)
+    hint: Precisas de n² entre 2026 × 10ᵏ e 2027 × 10ᵏ para algum k. Tira raízes quadradas e procura um inteiro no meio, com k = 0, 1, 2, …
+    a: |
+      4502 (4502² = 20 268 004). Para k de 0 a 3 o intervalo das raízes não tem nenhum inteiro: √2026–√2027 ≈ 45,011–45,022, √20260–√20270 ≈ 142,34–142,37, √202600–√202700 ≈ 450,11–450,22, √2026000–√2027000 ≈ 1423,4–1423,7. Para k = 4: √20 260 000–√20 270 000 ≈ 4501,1–4502,2, que contém 4502.
+
+- answer: [9]
+  en:
+    title: A one and a six
+    q: |
+      You roll a die until you have seen both a 1 and a 6 (in any order, not necessarily in a row).
+
+      On average, how many rolls does it take?
+    hint: Split it into two waits: until the first of {1, 6} appears, then until the other one appears.
+    a: |
+      9. The first wait succeeds with probability 2/6 each roll, so it takes 3 rolls on average. Then you need the other number, probability 1/6 each roll: 6 rolls on average. Total 3 + 6 = 9.
+  pt:
+    title: Um um e um seis
+    q: |
+      Lanças um dado até teres visto um 1 e um 6 (por qualquer ordem, não necessariamente seguidos).
+
+      Em média, quantos lançamentos são precisos?
+    hint: Divide em duas esperas: até sair o primeiro de {1, 6}, e depois até sair o outro.
+    a: |
+      9. A primeira espera tem sucesso com probabilidade 2/6 em cada lançamento, por isso demora em média 3. Depois precisas do outro número, probabilidade 1/6 em cada lançamento: em média 6. Total 3 + 6 = 9.
+
+- answer: [1568]
+  en:
+    title: Two rooks
+    q: |
+      In how many ways can you place two identical rooks on an 8 × 8 chessboard so that they don't attack each other (not in the same row or column)?
+    hint: Place one rook, count the safe squares for the other, and remember the rooks are identical.
+    a: |
+      1568. The first rook has 64 squares. It attacks 14 others (7 in its row, 7 in its column), leaving 64 − 1 − 14 = 49 squares for the second. That's 64 × 49 = 3136 ordered placements, and since the rooks are identical each is counted twice: 3136 ÷ 2 = 1568.
+  pt:
+    title: Duas torres
+    q: |
+      De quantas maneiras podes pôr duas torres iguais num tabuleiro de xadrez 8 × 8 sem que se ataquem (nem na mesma linha nem na mesma coluna)?
+    hint: Põe uma torre, conta as casas seguras para a outra, e lembra-te de que as torres são iguais.
+    a: |
+      1568. A primeira torre tem 64 casas. Ataca 14 outras (7 na linha, 7 na coluna), sobrando 64 − 1 − 14 = 49 casas para a segunda. São 64 × 49 = 3136 colocações por ordem, e como as torres são iguais cada uma conta duas vezes: 3136 ÷ 2 = 1568.

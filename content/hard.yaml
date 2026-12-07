@@ -1225,3 +1225,638 @@
     hint: No máximo uma pode ser verdadeira.
     a: |
       Só a 99. Contradizem-se, por isso no máximo uma é verdadeira. Não podem ser todas falsas (então a 100 seria verdadeira). Logo exatamente uma é verdadeira e 99 são falsas, que é a afirmação 99.
+
+- answer: [533, 533.33]
+  tol: 0.5
+  en:
+    title: Camel and bananas
+    q: |
+      You have 3,000 bananas and a camel at the edge of a desert 1,000 km wide. The camel can carry at most 1,000 bananas at a time, and it eats 1 banana for every kilometre it walks, whether loaded or not. You can leave piles of bananas anywhere along the way.
+
+      What is the largest number of bananas you can get to the other side?
+    hint: While you have more than 2,000 bananas, every kilometre costs 5 bananas (3 trips forward, 2 back). When should you stop doing that?
+    a: |
+      533. With more than 2,000 bananas you need 3 loads, so each km of progress costs 5 bananas (3 forward, 2 back). After 200 km you've used 1,000 and have 2,000 left. Now 2 loads: 3 bananas per km. After 333⅓ km more you've used another 1,000 and have 1,000 left, 533⅓ km from the start. The last 466⅔ km take one trip, leaving 533⅓, so 533 whole bananas.
+  pt:
+    title: O camelo e as bananas
+    q: |
+      Tens 3000 bananas e um camelo à beira de um deserto com 1000 km de largura. O camelo carrega no máximo 1000 bananas de cada vez, e come 1 banana por cada quilómetro que anda, carregado ou não. Podes deixar montes de bananas em qualquer sítio pelo caminho.
+
+      Qual é o maior número de bananas que consegues levar até ao outro lado?
+    hint: Enquanto tiveres mais de 2000 bananas, cada quilómetro custa 5 bananas (3 viagens para a frente, 2 para trás). Quando deves parar de fazer isso?
+    a: |
+      533. Com mais de 2000 bananas precisas de 3 cargas, por isso cada km de avanço custa 5 bananas (3 para a frente, 2 para trás). Ao fim de 200 km gastaste 1000 e ficas com 2000. Agora 2 cargas: 3 bananas por km. Ao fim de mais 333⅓ km gastaste outras 1000 e ficas com 1000, a 533⅓ km do início. Os últimos 466⅔ km fazem-se numa só viagem e sobram 533⅓, ou seja, 533 bananas inteiras.
+
+- answer: [20]
+  en:
+    title: Newton's cows
+    q: |
+      Grass in a meadow grows at a steady rate. 70 cows would eat the meadow bare in 24 days; 30 cows would take 60 days.
+
+      How many cows would eat it bare in exactly 96 days?
+    hint: Let G be the grass at the start and g the daily growth, both measured in "cow-days" of food.
+    a: |
+      20. 70 × 24 = G + 24g and 30 × 60 = G + 60g, so 1680 = G + 24g and 1800 = G + 60g. Subtracting, 36g = 120, so g = 10/3 and G = 1600. In 96 days there's 1600 + 96 × 10/3 = 1920 cow-days of food, enough for 1920 ÷ 96 = 20 cows.
+  pt:
+    title: As vacas de Newton
+    q: |
+      A erva de um prado cresce a um ritmo constante. 70 vacas comem o prado todo em 24 dias; 30 vacas demoram 60 dias.
+
+      Quantas vacas comem o prado todo em exatamente 96 dias?
+    hint: Seja E a erva inicial e c o crescimento diário, ambos medidos em "dias-vaca" de comida.
+    a: |
+      20. 70 × 24 = E + 24c e 30 × 60 = E + 60c, ou seja, 1680 = E + 24c e 1800 = E + 60c. Subtraindo, 36c = 120, logo c = 10/3 e E = 1600. Em 96 dias há 1600 + 96 × 10/3 = 1920 dias-vaca de comida, que chegam para 1920 ÷ 96 = 20 vacas.
+
+- answer: [3816547290]
+  en:
+    title: Divisible prefixes
+    q: |
+      Find the 10-digit number that uses each digit 0–9 exactly once, such that its first digit is divisible by 1, its first two digits form a number divisible by 2, its first three digits a number divisible by 3, and so on, up to all ten digits being divisible by 10.
+    hint: The 10th digit is 0 and the 5th is 5. The even positions hold the even digits. Then use the rules for 4 and 8.
+    a: |
+      3816547290. Divisibility by 10 and 5 forces the 10th digit to be 0 and the 5th to be 5. Positions 2, 4, 6, 8 must be even, so 1, 3, 7, 9 are odd. The first 3 digits, and the next 3, must each have a digit sum divisible by 3; the 4th digit must make digits 3–4 divisible by 4 (so it's 2 or 6), and digits 6–8 must be divisible by 8. Trying the few remaining options leaves only 3816547290.
+  pt:
+    title: Prefixos divisíveis
+    q: |
+      Encontra o número de 10 algarismos que usa cada algarismo de 0 a 9 exatamente uma vez, de forma que o primeiro algarismo seja divisível por 1, os dois primeiros formem um número divisível por 2, os três primeiros um número divisível por 3, e assim por diante, até os dez algarismos serem divisíveis por 10.
+    hint: O 10.º algarismo é 0 e o 5.º é 5. As posições pares têm os algarismos pares. Depois usa as regras do 4 e do 8.
+    a: |
+      3816547290. A divisibilidade por 10 e por 5 obriga o 10.º algarismo a ser 0 e o 5.º a ser 5. As posições 2, 4, 6, 8 têm de ser pares, por isso 1, 3, 7, 9 são ímpares. Os 3 primeiros algarismos, e os 3 seguintes, têm de somar um múltiplo de 3; o 4.º tem de tornar os algarismos 3–4 divisíveis por 4 (por isso é 2 ou 6), e os algarismos 6–8 têm de ser divisíveis por 8. Testando as poucas hipóteses que sobram, só fica 3816547290.
+
+- answer: [3]
+  en:
+    title: Around the world
+    q: |
+      Identical planes are based at one airport on the equator. A full tank lets a plane fly exactly halfway round the world. Planes can pass any amount of fuel to each other in mid-air, instantly. Every plane must get back to the airport safely, and the airport is the only place to refuel.
+
+      What is the fewest planes needed so that one of them flies all the way round the world?
+    hint: Measure fuel in distance: a full tank is ½ of the way round. Helpers should go out with the main plane, and some should come back the other way to meet it.
+    a: |
+      3. Call them A, B, C (fuel measured as distance, a full tank = ½).
+
+      A, B and C take off together. After ⅛ of the way, C gives ⅛ to A and ⅛ to B (filling them) and flies home on its last ⅛. At ¼, B gives ⅛ to A (filling it) and flies home on its last ¼. A now flies on a full tank and runs dry at ¾.
+
+      Meanwhile C, refuelled, flies the other way and meets A at the ¾ point with ¼ left. It gives A ⅛, and both head home with ⅛ each, running dry at ⅞. There B, refuelled, meets them with ⅜, gives each ⅛ and keeps ⅛, and all three fly the last ⅛ home. Two planes can't do it: they can't carry enough fuel past the halfway point.
+
+  pt:
+    title: À volta do mundo
+    q: |
+      Há aviões iguais num aeroporto no equador. Com o depósito cheio, um avião voa exatamente metade da volta ao mundo. Os aviões podem passar combustível uns aos outros em pleno voo, instantaneamente. Todos têm de voltar ao aeroporto em segurança, e só lá se pode reabastecer.
+
+      Qual é o menor número de aviões para que um deles dê a volta ao mundo inteira?
+    hint: Mede o combustível em distância: um depósito cheio é ½ da volta. Os ajudantes devem sair com o avião principal, e alguns devem ir ao seu encontro pelo outro lado.
+    a: |
+      3. Chama-lhes A, B e C (combustível medido em distância, depósito cheio = ½).
+
+      A, B e C descolam juntos. A ⅛ do caminho, o C dá ⅛ ao A e ⅛ ao B (enchendo-os) e volta para casa com o ⅛ que lhe resta. A ¼, o B dá ⅛ ao A (enchendo-o) e volta com o ¼ que lhe resta. O A segue com o depósito cheio e fica sem combustível aos ¾.
+
+      Entretanto o C, reabastecido, parte no sentido contrário e encontra o A no ponto ¾ com ¼ de combustível. Dá ⅛ ao A, e os dois seguem para casa com ⅛ cada, ficando sem combustível aos ⅞. Aí o B, reabastecido, chega com ⅜, dá ⅛ a cada um e fica com ⅛, e os três fazem juntos o último ⅛ até casa. Com dois aviões não dá: não conseguem levar combustível suficiente para lá de meio caminho.
+
+- answer: [6210001000]
+  en:
+    title: Self-describing number
+    q: |
+      Find the 10-digit number whose first digit tells how many 0s it contains, whose second digit tells how many 1s it contains, and so on, until the tenth digit, which tells how many 9s it contains.
+    hint: The digits add up to 10 (there are 10 digits in total). Most of them must be 0, so the first digit is large.
+    a: |
+      6210001000. It has six 0s, two 1s, one 2 and one 6, exactly as its digits say. The digits must add up to 10, so there are many 0s and the first digit is big; trying first digit 6 with one 6 and the smallest possible counts of 1s and 2s gives the only solution.
+  pt:
+    title: Número que se descreve
+    q: |
+      Encontra o número de 10 algarismos cujo primeiro algarismo diz quantos 0 tem, o segundo diz quantos 1 tem, e assim por diante, até ao décimo, que diz quantos 9 tem.
+    hint: Os algarismos somam 10 (há 10 algarismos ao todo). A maior parte tem de ser 0, por isso o primeiro algarismo é grande.
+    a: |
+      6210001000. Tem seis 0, dois 1, um 2 e um 6, exatamente como dizem os seus algarismos. Os algarismos têm de somar 10, por isso há muitos zeros e o primeiro algarismo é grande; testando 6 como primeiro algarismo, com um 6 e o mínimo de 1 e de 2, sai a única solução.
+
+- en:
+    title: The five-card trick
+    q: |
+      A spectator picks any 5 cards from a normal deck and gives them to the magician's assistant. The assistant hands one card back to the spectator and lays the other 4 face up in a row, in an order of her choosing. The magician walks in, looks at the 4 cards and names the hidden card.
+
+      How do they do it? (No signals except the 4 cards and their order.)
+    hint: With 5 cards, at least two share a suit. And 3 cards can be put in 6 different orders.
+    a: |
+      Among 5 cards, two share a suit. The assistant hides one of them and shows the other first, which tells the magician the suit. Picture the 13 ranks on a clock: one of the two cards is at most 6 steps ahead of the other. She hides the one that is ahead, and shows the other first.
+
+      The remaining 3 cards are ranked low, middle, high (by rank, then suit), and their order encodes a number 1–6: LMH = 1, LHM = 2, MLH = 3, MHL = 4, HLM = 5, HML = 6. The magician counts that many steps from the first card (wrapping from K to A) and names the card.
+  pt:
+    title: O truque das cinco cartas
+    q: |
+      Um espectador escolhe 5 cartas quaisquer de um baralho normal e entrega-as à assistente do mágico. Ela devolve uma carta ao espectador e põe as outras 4 viradas para cima, em fila, pela ordem que quiser. O mágico entra, olha para as 4 cartas e diz qual é a carta escondida.
+
+      Como fazem? (Sem sinais, só as 4 cartas e a ordem delas.)
+    hint: Com 5 cartas, pelo menos duas são do mesmo naipe. E 3 cartas podem ficar em 6 ordens diferentes.
+    a: |
+      Entre 5 cartas, duas são do mesmo naipe. A assistente esconde uma delas e mostra a outra em primeiro lugar, o que diz o naipe ao mágico. Imagina os 13 valores num relógio: uma das duas está no máximo 6 passos à frente da outra. Ela esconde a que está à frente e mostra a outra primeiro.
+
+      As outras 3 cartas ordenam-se em baixa, média e alta (pelo valor e depois pelo naipe), e a ordem em que aparecem dá um número de 1 a 6: BMA = 1, BAM = 2, MBA = 3, MAB = 4, ABM = 5, AMB = 6. O mágico conta esses passos a partir da primeira carta (do Rei volta ao Ás) e diz a carta.
+
+- en:
+    title: Ten hats, ten colours
+    q: |
+      Ten people each get a hat in one of 10 colours (numbered 0–9), chosen freely by the host; colours may repeat. Each person sees everyone else's hat but not their own. At the same moment, with no communication, each one guesses their own hat's colour.
+
+      They can agree a plan beforehand. Find a plan that guarantees at least one correct guess.
+    hint: Number the people 0 to 9. Person k should bet on something about the total of all the hats.
+    a: |
+      Number the people 0–9. Person k assumes the total of all ten colours ends in the digit k (i.e. has remainder k when divided by 10). He adds up the nine hats he sees and guesses the colour that would make the total end in k.
+
+      The real total ends in some digit d, so person d's assumption is true and his guess is right.
+  pt:
+    title: Dez chapéus, dez cores
+    q: |
+      Dez pessoas recebem cada uma um chapéu de uma de 10 cores (numeradas de 0 a 9), escolhidas à vontade pelo apresentador; as cores podem repetir-se. Cada pessoa vê os chapéus de todas as outras mas não o seu. Ao mesmo tempo, sem comunicar, cada uma tenta adivinhar a cor do seu chapéu.
+
+      Podem combinar um plano antes. Encontra um plano que garanta pelo menos um palpite certo.
+    hint: Numera as pessoas de 0 a 9. A pessoa k deve apostar em algo sobre o total de todos os chapéus.
+    a: |
+      Numera as pessoas de 0 a 9. A pessoa k assume que o total das dez cores acaba no algarismo k (isto é, tem resto k na divisão por 10). Soma os nove chapéus que vê e diz a cor que faria o total acabar em k.
+
+      O total verdadeiro acaba num algarismo d, por isso a suposição da pessoa d é verdadeira e o palpite dela está certo.
+
+- en:
+    title: The duck and the fox
+    q: |
+      A duck is in the middle of a circular pond. A fox waits on the shore. The fox can't swim, but it runs round the edge 4 times faster than the duck swims, always heading the best way. The duck can only take off from land, and if it reaches the shore before the fox gets there, it escapes.
+
+      Can the duck escape? How?
+    hint: Close to the centre, the duck can circle faster (in angle) than the fox can run round the edge.
+    a: |
+      Yes. On a circle of radius just under ¼ of the pond's radius r, the duck's angular speed is higher than the fox's, so it can swim round until it's directly opposite the fox. Then it swims straight for the shore: about ¾ r to go. The fox must run half the circumference, π r, at 4 times the speed, which takes as long as the duck swimming π r / 4 ≈ 0.785 r. Since 0.75 r < 0.785 r, the duck lands first and flies away.
+  pt:
+    title: O pato e a raposa
+    q: |
+      Um pato está no meio de um lago circular. Uma raposa espera na margem. A raposa não nada, mas corre à volta da margem 4 vezes mais depressa do que o pato nada, e escolhe sempre o melhor caminho. O pato só consegue levantar voo em terra, e se chegar à margem antes da raposa, escapa.
+
+      O pato consegue escapar? Como?
+    hint: Perto do centro, o pato consegue dar a volta mais depressa (em ângulo) do que a raposa à beira.
+    a: |
+      Sim. Num círculo de raio um pouco menor do que ¼ do raio r do lago, a velocidade angular do pato é maior do que a da raposa, por isso ele pode nadar às voltas até ficar exatamente do lado oposto à raposa. Depois nada a direito para a margem: faltam cerca de ¾ r. A raposa tem de correr meia volta, π r, a 4 vezes a velocidade, o que demora o mesmo que o pato a nadar π r / 4 ≈ 0,785 r. Como 0,75 r < 0,785 r, o pato chega primeiro e voa.
+
+- en:
+    title: Any two squares
+    q: |
+      You remove one white square and one black square from anywhere on an 8 × 8 chessboard.
+
+      Can the remaining 62 squares always be covered exactly by 31 dominoes (each domino covers two neighbouring squares)?
+    hint: Find one long path that visits every square of the board, moving only between neighbouring squares, and comes back to where it started.
+    a: |
+      Yes, always. Draw a closed path that visits every square once, moving between neighbours (snake up and down the columns and come back along the edge). Squares alternate in colour along it. Removing a white and a black square cuts the loop into two pieces, each of which has an even number of squares (because the colours alternate and the cuts are at opposite colours). Each piece can then be covered by dominoes laid along the path.
+  pt:
+    title: Duas casas quaisquer
+    q: |
+      Tiras uma casa branca e uma casa preta de qualquer sítio de um tabuleiro de xadrez 8 × 8.
+
+      As 62 casas que sobram podem sempre ser cobertas exatamente por 31 dominós (cada dominó cobre duas casas vizinhas)?
+    hint: Encontra um caminho comprido que passe por todas as casas, andando só entre casas vizinhas, e volte ao início.
+    a: |
+      Sim, sempre. Desenha um caminho fechado que passa uma vez por cada casa, andando entre vizinhas (em ziguezague pelas colunas e de volta pela borda). As cores alternam ao longo dele. Tirar uma casa branca e uma preta parte o circuito em dois troços, cada um com um número par de casas (porque as cores alternam e os cortes são em cores opostas). Cada troço pode ser coberto com dominós colocados ao longo do caminho.
+
+- en:
+    title: Four neighbours
+    q: |
+      Four houses stand in a row, numbered 1 to 4 from left to right. Ana, Bruno, Carla and Duarte live in them, one each. Each has a different pet (cat, dog, fish, parrot) and a different favourite drink (coffee, tea, milk, juice).
+
+      1. Bruno drinks tea.
+      2. Milk is drunk in house 2.
+      3. Carla lives in one of the end houses.
+      4. The cat owner drinks coffee.
+      5. Duarte has the parrot.
+      6. The dog lives in house 4.
+      7. The juice drinker lives somewhere to the left of Bruno.
+      8. Carla doesn't have the cat.
+
+      Who owns the fish?
+    hint: Where can Bruno live? Try house 3 and see what happens to the coffee.
+    a: |
+      Carla.
+
+      Bruno drinks tea, so he's not in house 2 (milk), and juice is to his left, so he's not in house 1. If Bruno were in 3, juice would be in house 1 and coffee in house 4, but house 4 has the dog, not the cat. So Bruno is in house 4 (dog, tea). Carla is at an end: house 1. Coffee goes with the cat, and Carla has no cat, so coffee and the cat are in house 3 and juice in house 1. Duarte has the parrot, so he's in house 2 and Ana in house 3. That leaves the fish for Carla.
+  pt:
+    title: Quatro vizinhos
+    q: |
+      Há quatro casas em fila, numeradas de 1 a 4 da esquerda para a direita. Nelas moram a Ana, o Bruno, a Carla e o Duarte, um em cada. Cada um tem um animal diferente (gato, cão, peixe, papagaio) e uma bebida preferida diferente (café, chá, leite, sumo).
+
+      1. O Bruno bebe chá.
+      2. Na casa 2 bebe-se leite.
+      3. A Carla mora numa das casas das pontas.
+      4. Quem tem o gato bebe café.
+      5. O Duarte tem o papagaio.
+      6. O cão vive na casa 4.
+      7. Quem bebe sumo mora algures à esquerda do Bruno.
+      8. A Carla não tem o gato.
+
+      Quem tem o peixe?
+    hint: Onde pode morar o Bruno? Experimenta a casa 3 e vê o que acontece ao café.
+    a: |
+      A Carla.
+
+      O Bruno bebe chá, por isso não está na casa 2 (leite), e o sumo fica à esquerda dele, por isso não está na casa 1. Se o Bruno estivesse na 3, o sumo seria na casa 1 e o café na casa 4, mas a casa 4 tem o cão, não o gato. Logo o Bruno está na casa 4 (cão, chá). A Carla está numa ponta: casa 1. O café vai com o gato, e a Carla não tem gato, por isso o café e o gato estão na casa 3 e o sumo na casa 1. O Duarte tem o papagaio, por isso está na casa 2 e a Ana na casa 3. Sobra o peixe para a Carla.
+
+- answer: [0.75]
+  en:
+    title: Penney's game
+    q: |
+      We'll flip a fair coin over and over. You bet on the pattern heads-heads-tails (HHT); I bet on tails-heads-heads (THH). Whoever's pattern appears first, as three consecutive flips, wins.
+
+      What is the probability that I win? (Give a decimal.)
+    hint: If the first two flips aren't both heads, can you ever win?
+    a: |
+      0.75. You can only win if the first two flips are HH (probability ¼): after that a T must eventually come, and it completes HHT before any THH can form. In every other case, a T appears before HH does, and from then on the first HH that appears is preceded by a T, giving THH first. So I win with probability 1 − ¼ = ¾.
+  pt:
+    title: O jogo de Penney
+    q: |
+      Vamos lançar uma moeda equilibrada muitas vezes. Tu apostas no padrão cara-cara-coroa (CCK, com C = cara e K = coroa); eu aposto em coroa-cara-cara (KCC). Ganha quem vir o seu padrão aparecer primeiro, em três lançamentos seguidos.
+
+      Qual é a probabilidade de eu ganhar? (Dá um decimal.)
+    hint: Se os dois primeiros lançamentos não forem os dois cara, alguma vez podes ganhar?
+    a: |
+      0,75. Só ganhas se os dois primeiros lançamentos forem CC (probabilidade ¼): a partir daí acaba por sair um K, que completa CCK antes de se formar algum KCC. Em todos os outros casos, sai um K antes de CC, e daí em diante o primeiro CC que aparecer tem um K antes, dando KCC primeiro. Por isso ganho com probabilidade 1 − ¼ = ¾.
+
+- answer: [41312432, 23421314]
+  en:
+    title: Langford's blocks
+    q: |
+      Arrange the digits 1, 1, 2, 2, 3, 3, 4, 4 in a row so that there is exactly one digit between the two 1s, two digits between the two 2s, three between the two 3s and four between the two 4s.
+
+      Write the arrangement as an 8-digit number.
+    hint: The two 4s are 5 places apart, so they must be in positions 1 & 6, 2 & 7 or 3 & 8.
+    a: |
+      41312432 (or its reverse, 23421314). Check: 4 _ _ _ _ 4 has four digits between; 1 3 1 has one between; 3 1 2 4 3 has three between; 2 4 3 2 has two between. Placing the 4s first and then the 3s quickly leads to this, the only arrangement apart from its mirror image.
+  pt:
+    title: Os blocos de Langford
+    q: |
+      Arruma os algarismos 1, 1, 2, 2, 3, 3, 4, 4 em fila de forma que haja exatamente um algarismo entre os dois 1, dois entre os dois 2, três entre os dois 3 e quatro entre os dois 4.
+
+      Escreve a fila como um número de 8 algarismos.
+    hint: Os dois 4 estão a 5 lugares de distância, por isso ficam nas posições 1 e 6, 2 e 7, ou 3 e 8.
+    a: |
+      41312432 (ou o inverso, 23421314). Confirma: 4 _ _ _ _ 4 tem quatro algarismos pelo meio; 1 3 1 tem um; 3 1 2 4 3 tem três; 2 4 3 2 tem dois. Pondo primeiro os 4 e depois os 3, chega-se depressa a esta, a única disposição além da sua imagem ao espelho.
+
+- en:
+    title: The fifteen game
+    q: |
+      Two players take turns choosing numbers from 1 to 9; each number can be chosen only once. The first player to hold three numbers that add up to exactly 15 wins.
+
+      With perfect play from both sides, who wins?
+    hint: Arrange 1 to 9 in a 3 × 3 magic square.
+    a: |
+      Nobody: it's a draw. In the magic square
+      2 7 6
+      9 5 1
+      4 3 8
+      the sets of three numbers adding to 15 are exactly the 8 rows, columns and diagonals. So the game is noughts and crosses in disguise, and perfect play in noughts and crosses is a draw.
+  pt:
+    title: O jogo do quinze
+    q: |
+      Dois jogadores escolhem à vez números de 1 a 9; cada número só pode ser escolhido uma vez. Ganha o primeiro a ter três números que somem exatamente 15.
+
+      Se os dois jogarem na perfeição, quem ganha?
+    hint: Arruma os números de 1 a 9 num quadrado mágico 3 × 3.
+    a: |
+      Ninguém: é empate. No quadrado mágico
+      2 7 6
+      9 5 1
+      4 3 8
+      os conjuntos de três números que somam 15 são exatamente as 8 linhas, colunas e diagonais. Portanto o jogo é o jogo do galo disfarçado, e o jogo do galo bem jogado dá sempre empate.
+
+- answer: [0.75]
+  en:
+    title: Three hats, one team
+    q: |
+      Three players each get a red or blue hat at random (50/50, independently). Each sees the other two hats but not their own. Simultaneously, each player either guesses their own hat colour or passes. The team wins if at least one player guesses and nobody guesses wrong.
+
+      With the best plan agreed beforehand, what is the team's chance of winning? (Give a decimal.)
+    hint: Most of the time, two of the hats match. Bet on the hats not all being the same colour.
+    a: |
+      0.75. Plan: if you see two hats of the same colour, guess the opposite colour; if you see two different colours, pass. Whenever the hats aren't all the same (6 of the 8 equally likely cases), exactly one player sees a matching pair and guesses correctly while the others pass. Only when all three hats match (2 cases) does everyone guess wrong. So the team wins 6/8 = 0.75 of the time, and no plan does better.
+  pt:
+    title: Três chapéus, uma equipa
+    q: |
+      Três jogadores recebem cada um um chapéu vermelho ou azul ao acaso (50/50, de forma independente). Cada um vê os outros dois chapéus mas não o seu. Ao mesmo tempo, cada jogador ou diz a cor do seu chapéu ou passa. A equipa ganha se pelo menos um disser uma cor e ninguém errar.
+
+      Com o melhor plano combinado antes, qual é a probabilidade de a equipa ganhar? (Dá um decimal.)
+    hint: Na maior parte das vezes, dois dos chapéus são iguais. Aposta em que os chapéus não são todos da mesma cor.
+    a: |
+      0,75. Plano: se vês dois chapéus da mesma cor, diz a cor contrária; se vês duas cores diferentes, passa. Sempre que os chapéus não são todos iguais (6 dos 8 casos igualmente prováveis), exatamente um jogador vê um par igual e acerta, enquanto os outros passam. Só quando os três chapéus são iguais (2 casos) é que todos erram. A equipa ganha 6/8 = 0,75 das vezes, e nenhum plano faz melhor.
+
+- en:
+    title: South, east, north
+    q: |
+      An explorer walks 1 km south, then 1 km east, then 1 km north, and ends up exactly where she started. The North Pole is one place where this works.
+
+      Are there any other starting points? How many?
+    hint: Look near the South Pole, where walking east can take you all the way round a small circle.
+    a: |
+      Yes, infinitely many. Near the South Pole there's a circle of latitude exactly 1 km round. Start 1 km north of any point on it: walk south onto the circle, walk east 1 km (one full lap), walk north back to the start. The same works with circles ½ km round (two laps), ⅓ km (three laps), and so on, each giving a whole ring of starting points.
+  pt:
+    title: Sul, este, norte
+    q: |
+      Uma exploradora anda 1 km para sul, depois 1 km para este, depois 1 km para norte, e acaba exatamente onde começou. O Polo Norte é um sítio onde isto funciona.
+
+      Há outros pontos de partida? Quantos?
+    hint: Procura perto do Polo Sul, onde andar para este pode dar a volta completa a um círculo pequeno.
+    a: |
+      Sim, infinitos. Perto do Polo Sul há um paralelo com exatamente 1 km de perímetro. Começa 1 km a norte de qualquer ponto dele: andas para sul até ao paralelo, andas 1 km para este (uma volta inteira) e voltas para norte até ao início. O mesmo funciona com paralelos de ½ km (duas voltas), ⅓ km (três voltas), etc., e cada um dá um anel inteiro de pontos de partida.
+
+- answer: [26]
+  en:
+    title: Slicing a cheese
+    q: |
+      You have a big round cheese and make 5 straight, flat cuts with a long knife, without moving the pieces between cuts.
+
+      What is the largest number of pieces you can get?
+    hint: With a flat pizza, n cuts give at most 1 + n + n(n − 1)/2 pieces. Each new cut through the cheese is a flat slice that is itself cut by the earlier cuts like a pizza.
+    a: |
+      26. The new cut through the cheese is a flat surface crossed by the earlier cuts as lines, like a pizza, and every piece it's split into splits one old piece into two. Pizza pieces for 0, 1, 2, 3, 4 cuts: 1, 2, 4, 7, 11. Cheese pieces: 1, then 1 + 1 = 2, 2 + 2 = 4, 4 + 4 = 8, 8 + 7 = 15, 15 + 11 = 26.
+  pt:
+    title: Cortar um queijo
+    q: |
+      Tens um queijo grande e redondo e fazes 5 cortes retos e planos com uma faca comprida, sem mexer nos bocados entre cortes.
+
+      Qual é o maior número de bocados que consegues?
+    hint: Numa piza, n cortes dão no máximo 1 + n + n(n − 1)/2 fatias. Cada novo corte no queijo é uma superfície plana que os cortes anteriores dividem como uma piza.
+    a: |
+      26. O novo corte no queijo é uma superfície plana atravessada pelos cortes anteriores como retas, tal como uma piza, e cada fatia dessa "piza" parte um bocado antigo em dois. Fatias de piza para 0, 1, 2, 3, 4 cortes: 1, 2, 4, 7, 11. Bocados de queijo: 1, depois 1 + 1 = 2, 2 + 2 = 4, 4 + 4 = 8, 8 + 7 = 15, 15 + 11 = 26.
+
+- answer: [6]
+  en:
+    title: Hide and seek
+    q: |
+      A princess hides in one of 5 rooms in a row. Every night she moves to a room next door (left or right; she must move). Every morning you may open exactly one door to look.
+
+      What is the smallest number of mornings that guarantees you find her?
+    hint: Room numbers alternate between odd and even each night. Sweep in one direction for one parity, then back for the other.
+    a: |
+      6: check rooms 2, 3, 4, then 4, 3, 2.
+
+      If she started in an even room, the sweep 2, 3, 4 catches her: she can't slip past you without landing on the room you're checking. If not, after those 3 nights she's in an even room on day 4, and the sweep 4, 3, 2 catches her the same way. Fewer than 6 checks always leaves her a way out.
+  pt:
+    title: Escondidas
+    q: |
+      Uma princesa esconde-se num de 5 quartos em fila. Todas as noites muda para um quarto vizinho (esquerda ou direita; tem de mudar). Todas as manhãs podes abrir exatamente uma porta para espreitar.
+
+      Qual é o menor número de manhãs que te garante encontrá-la?
+    hint: O número do quarto alterna entre par e ímpar todas as noites. Varre numa direção para uma paridade e depois volta para a outra.
+    a: |
+      6: espreita os quartos 2, 3, 4 e depois 4, 3, 2.
+
+      Se ela começou num quarto par, a varredura 2, 3, 4 apanha-a: ela não consegue passar por ti sem cair no quarto que estás a ver. Se não, depois dessas 3 noites ela está num quarto par no dia 4, e a varredura 4, 3, 2 apanha-a da mesma maneira. Com menos de 6 espreitadelas ela tem sempre por onde fugir.
+
+- en:
+    title: Anchor in the pool
+    q: |
+      You're sitting in a small boat in a swimming pool, with a heavy iron anchor in the boat. You throw the anchor overboard and it sinks to the bottom.
+
+      Does the water level of the pool go up, go down, or stay the same?
+    hint: A floating object pushes aside its weight in water; a sunken one only its volume.
+    a: |
+      It goes down. In the boat, the anchor pushes aside its own weight of water, which (iron being about 8 times denser than water) is about 8 times its volume. On the bottom it only pushes aside its own volume. So less water is displaced and the level falls.
+  pt:
+    title: Âncora na piscina
+    q: |
+      Estás sentado num pequeno barco numa piscina, com uma âncora de ferro pesada lá dentro. Atiras a âncora borda fora e ela vai ao fundo.
+
+      O nível da água da piscina sobe, desce ou fica igual?
+    hint: Um objeto a flutuar desloca o seu peso em água; um afundado, só o seu volume.
+    a: |
+      Desce. No barco, a âncora desloca o seu peso em água, o que (como o ferro é cerca de 8 vezes mais denso do que a água) é cerca de 8 vezes o seu volume. No fundo só desloca o seu próprio volume. Por isso há menos água deslocada e o nível desce.
+
+- answer: [16]
+  en:
+    title: Guarini's knights
+    q: |
+      On a 3 × 3 board, two white knights stand on the top corners and two black knights on the bottom corners. Knights move as in chess, and only one knight can be on a square.
+
+      What is the smallest number of moves to swap them, so the white knights are on the bottom corners and the black ones on the top?
+    hint: Ignore the centre square (no knight can reach it). The 8 other squares, linked by knight moves, form a single loop.
+    a: |
+      16. Following knight moves, the 8 outer squares form a loop: corner, edge, corner, edge… in the order a knight can travel. Along this loop the knights sit as W, W, B, B (each pair 2 steps apart), and no knight can ever pass another. To swap, each knight has to travel 4 steps round the loop in the same direction: 4 × 4 = 16 moves.
+  pt:
+    title: Os cavalos de Guarini
+    q: |
+      Num tabuleiro 3 × 3, dois cavalos brancos estão nos cantos de cima e dois pretos nos cantos de baixo. Os cavalos movem-se como no xadrez, e só pode haver um cavalo em cada casa.
+
+      Qual é o menor número de jogadas para os trocar, ficando os brancos nos cantos de baixo e os pretos nos de cima?
+    hint: Esquece a casa do centro (nenhum cavalo lá chega). As outras 8 casas, ligadas por saltos de cavalo, formam um único circuito.
+    a: |
+      16. Seguindo os saltos de cavalo, as 8 casas de fora formam um circuito: canto, meio, canto, meio… pela ordem em que um cavalo as percorre. Ao longo do circuito os cavalos ficam B, B, P, P (cada par a 2 passos), e nenhum cavalo pode ultrapassar outro. Para trocar, cada cavalo tem de andar 4 passos no circuito, todos no mesmo sentido: 4 × 4 = 16 jogadas.
+
+- answer: [0.5556, 0.556]
+  tol: 0.001
+  en:
+    title: Rock-paper-dice
+    q: |
+      There are three unusual dice:
+      A: 2, 2, 4, 4, 9, 9
+      B: 1, 1, 6, 6, 8, 8
+      C: 3, 3, 5, 5, 7, 7
+
+      Your friend picks one die, then you pick one of the other two. You each roll; higher number wins. If you choose well, what is your chance of winning? (Four decimals.)
+    hint: Work out the chance that A beats B, that B beats C and that C beats A.
+    a: |
+      5/9 ≈ 0.5556. A beats B with 5/9 (A's 9s always win; A's 2s and 4s beat only B's 1s). B beats C with 5/9 (B's 8s always win; B's 6s beat 3 and 5). C beats A with 5/9 (C's 3 beats 2; C's 5 and 7 beat 2 and 4). So whatever your friend picks, there's a die that beats it 5/9 of the time, like rock, paper, scissors.
+  pt:
+    title: Pedra-papel-dados
+    q: |
+      Há três dados estranhos:
+      A: 2, 2, 4, 4, 9, 9
+      B: 1, 1, 6, 6, 8, 8
+      C: 3, 3, 5, 5, 7, 7
+
+      O teu amigo escolhe um dado e depois tu escolhes um dos outros dois. Cada um lança o seu; ganha o número mais alto. Se escolheres bem, qual é a tua probabilidade de ganhar? (Quatro casas decimais.)
+    hint: Calcula a probabilidade de A ganhar a B, de B ganhar a C e de C ganhar a A.
+    a: |
+      5/9 ≈ 0,5556. A ganha a B com 5/9 (os 9 do A ganham sempre; os 2 e 4 só ganham aos 1 do B). B ganha a C com 5/9 (os 8 do B ganham sempre; os 6 ganham ao 3 e ao 5). C ganha a A com 5/9 (o 3 do C ganha ao 2; o 5 e o 7 ganham ao 2 e ao 4). Escolha o amigo o que escolher, há um dado que lhe ganha 5/9 das vezes, como na pedra, papel, tesoura.
+
+- en:
+    title: Five rows of four
+    q: |
+      Place 10 coins on a table so that they form 5 straight lines with exactly 4 coins in each line.
+    hint: A square grid won't work. Think of a famous shape with five points.
+    a: |
+      Draw a five-pointed star (a pentagram) and put a coin at each of its 10 corners: the 5 outer points and the 5 inner corners where the lines cross. Each of the star's 5 straight lines passes through exactly 4 coins: 2 outer points and 2 crossings.
+  pt:
+    title: Cinco filas de quatro
+    q: |
+      Põe 10 moedas em cima de uma mesa de forma que formem 5 linhas retas com exatamente 4 moedas em cada uma.
+    hint: Uma grelha quadrada não serve. Pensa numa forma famosa com cinco pontas.
+    a: |
+      Desenha uma estrela de cinco pontas (um pentagrama) e põe uma moeda em cada um dos seus 10 vértices: as 5 pontas e os 5 cantos de dentro onde as linhas se cruzam. Cada uma das 5 linhas retas da estrela passa por exatamente 4 moedas: 2 pontas e 2 cruzamentos.
+
+- en:
+    title: The poisoned chocolate
+    q: |
+      A chocolate bar is 4 squares by 7. The bottom-left square is poisoned. Two players take turns choosing any remaining square and eating it together with every square above it and to the right of it (a whole rectangle). Whoever has to eat the poisoned square loses.
+
+      With perfect play, who wins: the first or the second player?
+    hint: Suppose the second player had a winning reply to the first player taking just the top-right square. Could the first player have used that reply himself?
+    a: |
+      The first player. Suppose instead the second player could always win. Then she'd have a winning answer to the opening move "take only the top-right square". But whatever square that answer is, eating it also eats the top-right square, so the first player could simply have made that move at the start and be in the winning position himself. That's a contradiction, so the first player has a winning strategy. (The argument doesn't say what it is, just that it exists.)
+  pt:
+    title: O chocolate envenenado
+    q: |
+      Uma tablete de chocolate tem 4 quadrados por 7. O quadrado de baixo à esquerda está envenenado. Dois jogadores escolhem à vez um quadrado que ainda exista e comem-no, junto com todos os que estão acima e à direita dele (um retângulo inteiro). Quem tiver de comer o quadrado envenenado perde.
+
+      Jogando na perfeição, quem ganha: o primeiro ou o segundo jogador?
+    hint: Imagina que o segundo jogador tinha uma resposta vencedora para o primeiro comer só o quadrado de cima à direita. O primeiro jogador podia ter usado essa resposta ele próprio?
+    a: |
+      O primeiro. Imagina que o segundo jogador ganhava sempre. Então teria uma resposta vencedora à jogada de abertura "comer só o quadrado de cima à direita". Mas seja qual for o quadrado dessa resposta, comê-lo também come o quadrado de cima à direita, por isso o primeiro jogador podia ter feito essa jogada logo no início e ficar ele na posição vencedora. Isto é uma contradição, logo o primeiro jogador tem uma estratégia vencedora. (O argumento não diz qual é, só que existe.)
+
+- en:
+    title: The infinite hotel
+    q: |
+      A hotel has infinitely many rooms, numbered 1, 2, 3, …, and every room is occupied. A coach arrives with infinitely many new guests, numbered 1, 2, 3, …
+
+      Without putting two guests in one room or sending anyone away, how can the manager fit everybody in?
+    hint: There are as many even numbers as there are whole numbers.
+    a: |
+      Move every current guest from room n to room 2n. Now all the even rooms are taken and all the odd rooms are free. New guest number k goes into room 2k − 1. Everyone has their own room.
+  pt:
+    title: O hotel infinito
+    q: |
+      Um hotel tem infinitos quartos, numerados 1, 2, 3, …, e estão todos ocupados. Chega um autocarro com infinitos hóspedes novos, numerados 1, 2, 3, …
+
+      Sem pôr dois hóspedes no mesmo quarto nem mandar ninguém embora, como é que o gerente arranja lugar para todos?
+    hint: Há tantos números pares como números inteiros.
+    a: |
+      Muda cada hóspede atual do quarto n para o quarto 2n. Agora os quartos pares estão todos ocupados e os ímpares todos livres. O hóspede novo número k vai para o quarto 2k − 1. Toda a gente fica com o seu quarto.
+
+- answer: [62]
+  en:
+    title: Weighed in pairs
+    q: |
+      Five parcels are weighed two at a time, in every possible pair. The ten weights, in grams, are:
+
+      110, 112, 113, 114, 115, 116, 117, 118, 120, 121
+
+      How much does the heaviest parcel weigh?
+    hint: Each parcel appears in 4 of the pairs. The lightest pair is the two lightest parcels; the next is the lightest with the third lightest.
+    a: |
+      62 g (the parcels are 54, 56, 58, 59 and 62). Each parcel is in 4 pairs, so the total of all five is (110 + … + 121) ÷ 4 = 1156 ÷ 4 = 289. The two lightest weigh 110 and the two heaviest 121, so the middle one is 289 − 110 − 121 = 58. The lightest + middle = 112, so the lightest is 54; then the second is 56. The heaviest + middle = 120, so the heaviest is 62, and the fourth is 59.
+  pt:
+    title: Pesados aos pares
+    q: |
+      Cinco embrulhos são pesados dois a dois, em todos os pares possíveis. Os dez pesos, em gramas, são:
+
+      110, 112, 113, 114, 115, 116, 117, 118, 120, 121
+
+      Quanto pesa o embrulho mais pesado?
+    hint: Cada embrulho aparece em 4 pares. O par mais leve são os dois mais leves; o seguinte é o mais leve com o terceiro.
+    a: |
+      62 g (os embrulhos pesam 54, 56, 58, 59 e 62). Cada embrulho está em 4 pares, por isso os cinco juntos pesam (110 + … + 121) ÷ 4 = 1156 ÷ 4 = 289. Os dois mais leves pesam 110 e os dois mais pesados 121, logo o do meio pesa 289 − 110 − 121 = 58. O mais leve + o do meio = 112, logo o mais leve pesa 54 e o segundo 56. O mais pesado + o do meio = 120, logo o mais pesado pesa 62, e o quarto 59.
+
+- answer: [153846]
+  en:
+    title: Six to the front
+    q: |
+      Find the smallest whole number that ends in 6 and that becomes exactly 4 times bigger when you move that final 6 to the front. (For example, 1236 would become 6123.)
+    hint: Build it from the right. The last digit is 6; 4 × 6 = 24, so the second-to-last digit is 4, carry 2…
+    a: |
+      153846 (615384 = 4 × 153846). Multiply from the right, feeding each digit of the result back in as the next digit of the number: 4 × 6 = 24 → digit 4, carry 2; 4 × 4 + 2 = 18 → 8, carry 1; 4 × 8 + 1 = 33 → 3, carry 3; 4 × 3 + 3 = 15 → 5, carry 1; 4 × 5 + 1 = 21 → 1, carry 2; 4 × 1 + 2 = 6 with no carry. That's the 6, so stop: 153846.
+  pt:
+    title: O seis para a frente
+    q: |
+      Encontra o menor número inteiro que acaba em 6 e que fica exatamente 4 vezes maior quando passas esse 6 final para o início. (Por exemplo, 1236 passaria a 6123.)
+    hint: Constrói-o da direita para a esquerda. O último algarismo é 6; 4 × 6 = 24, por isso o penúltimo é 4, e vai 2…
+    a: |
+      153846 (615384 = 4 × 153846). Multiplica da direita para a esquerda, usando cada algarismo do resultado como o algarismo seguinte do número: 4 × 6 = 24 → 4, e vai 2; 4 × 4 + 2 = 18 → 8, e vai 1; 4 × 8 + 1 = 33 → 3, e vão 3; 4 × 3 + 3 = 15 → 5, e vai 1; 4 × 5 + 1 = 21 → 1, e vão 2; 4 × 1 + 2 = 6, sem transporte. É o 6, por isso para: 153846.
+
+- answer: [0.5]
+  en:
+    title: The lost boarding pass
+    q: |
+      100 passengers board a full plane with 100 seats, one at a time, each with an assigned seat. The first passenger has lost his boarding pass and sits in a random seat. Every later passenger takes their own seat if it's free, and otherwise sits in a random free seat.
+
+      What is the probability that the last passenger gets their own seat? (Give a decimal.)
+    hint: The last free seat is always either the first passenger's seat or the last passenger's seat. Why?
+    a: |
+      0.5. Whenever someone has to pick a random seat, if they pick the first passenger's seat everyone else then gets their own seat; if they pick the last passenger's seat, the last passenger is out of luck. Any other choice just passes the problem on. Those two seats are always equally likely to be chosen, so the game ends with each one with probability ½.
+  pt:
+    title: O cartão de embarque perdido
+    q: |
+      100 passageiros entram num avião cheio de 100 lugares, um de cada vez, cada um com lugar marcado. O primeiro perdeu o cartão de embarque e senta-se num lugar ao acaso. Cada um dos seguintes senta-se no seu lugar se estiver livre; se não, num lugar livre ao acaso.
+
+      Qual é a probabilidade de o último passageiro ficar no seu lugar? (Dá um decimal.)
+    hint: O último lugar livre é sempre o lugar do primeiro passageiro ou o do último. Porquê?
+    a: |
+      0,5. Sempre que alguém tem de escolher um lugar ao acaso, se escolher o lugar do primeiro passageiro, todos os outros ficam no seu lugar; se escolher o lugar do último, o último fica sem ele. Qualquer outra escolha só passa o problema adiante. Esses dois lugares têm sempre a mesma probabilidade de ser escolhidos, por isso cada um acaba por ganhar com probabilidade ½.
+
+- en:
+    title: A biased coin
+    q: |
+      You need a fair 50/50 decision, but the only coin you have is bent: it lands heads more often than tails, and you don't know by how much.
+
+      How can you use it to make a perfectly fair decision?
+    hint: Flip it twice. Which two outcomes are equally likely?
+    a: |
+      Flip it twice. If you get heads then tails, call it "A"; if tails then heads, call it "B". If both flips are the same, ignore them and flip twice again. Heads-tails and tails-heads both have probability p × (1 − p), so A and B are exactly equally likely. (This trick is due to John von Neumann.)
+  pt:
+    title: Uma moeda viciada
+    q: |
+      Precisas de uma decisão justa, 50/50, mas a única moeda que tens está torta: sai cara mais vezes do que coroa, e não sabes quanto.
+
+      Como a podes usar para tomar uma decisão perfeitamente justa?
+    hint: Lança-a duas vezes. Que dois resultados são igualmente prováveis?
+    a: |
+      Lança-a duas vezes. Se sair cara e depois coroa, é "A"; se sair coroa e depois cara, é "B". Se os dois lançamentos forem iguais, ignora-os e lança mais duas vezes. Cara-coroa e coroa-cara têm ambos probabilidade p × (1 − p), por isso A e B são exatamente igualmente prováveis. (O truque é de John von Neumann.)
+
+- answer: [63]
+  en:
+    title: Birth-year ages
+    q: |
+      This year, 2026, after both our birthdays, my age equals the last two digits of the year I was born. The same is true for my grandmother.
+
+      How old is my grandmother?
+    hint: If you were born in 19xy, your age is 2026 − 1900 − xy. Set that equal to xy. Then try 20xy.
+    a: |
+      63. Born in 19xy: 126 − xy = xy, so xy = 63, born in 1963, age 63. Born in 20xy: 26 − xy = xy, so xy = 13, born in 2013, age 13. (Born in 18xy would need xy = 113, impossible.) The grandmother is the older one: 63, and I'm 13.
+  pt:
+    title: Idades do ano de nascimento
+    q: |
+      Este ano, 2026, depois dos nossos aniversários, a minha idade é igual aos dois últimos algarismos do ano em que nasci. O mesmo acontece com a minha avó.
+
+      Que idade tem a minha avó?
+    hint: Se nasceste em 19xy, a tua idade é 2026 − 1900 − xy. Iguala isso a xy. Depois experimenta 20xy.
+    a: |
+      63. Nascida em 19xy: 126 − xy = xy, logo xy = 63, nasceu em 1963, tem 63 anos. Nascido em 20xy: 26 − xy = xy, logo xy = 13, nasceu em 2013, tem 13 anos. (Nascer em 18xy exigiria xy = 113, impossível.) A avó é a mais velha: 63, e eu tenho 13.
+
+- answer: [8]
+  en:
+    title: Perfect shuffles
+    q: |
+      A perfect "out-shuffle" splits a 52-card deck into two halves of 26 and interleaves them exactly, one card from each half in turn, so the top card stays on top and the bottom card stays at the bottom.
+
+      How many perfect out-shuffles bring the deck back to its original order?
+    hint: Number the positions 0 to 51. Where does the card in position k go? Think modulo 51.
+    a: |
+      8. With positions numbered 0–51, an out-shuffle moves the card at position k to position 2k (counting modulo 51), with position 51 fixed. After n shuffles the card is at 2ⁿ × k mod 51, so the deck is restored when 2ⁿ leaves remainder 1 on division by 51. Powers of 2 mod 51: 2, 4, 8, 16, 32, 13, 26, 1, so n = 8.
+  pt:
+    title: Baralhar na perfeição
+    q: |
+      Um "baralhar perfeito por fora" divide um baralho de 52 cartas em duas metades de 26 e intercala-as exatamente, uma carta de cada metade à vez, de forma que a carta de cima fica em cima e a de baixo fica em baixo.
+
+      Quantos destes baralhos perfeitos são precisos para o baralho voltar à ordem inicial?
+    hint: Numera as posições de 0 a 51. Para onde vai a carta da posição k? Pensa em módulo 51.
+    a: |
+      8. Numerando as posições de 0 a 51, cada baralhar leva a carta da posição k para a posição 2k (módulo 51), e a posição 51 fica fixa. Ao fim de n vezes a carta está em 2ⁿ × k mod 51, por isso o baralho volta à ordem quando 2ⁿ dá resto 1 na divisão por 51. Potências de 2 mod 51: 2, 4, 8, 16, 32, 13, 26, 1, logo n = 8.
+
+- answer: [27]
+  en:
+    title: Sicherman dice
+    q: |
+      Two strange six-sided dice, when rolled and added, give every total from 2 to 12 with exactly the same chances as two ordinary dice. Each face shows a positive whole number. One of the dice has faces 1, 2, 2, 3, 3, 4.
+
+      What is the sum of the six faces on the other die?
+    hint: The average total of two ordinary dice is 7. What does that tell you about the averages of the two strange dice?
+    a: |
+      27 (the other die is 1, 3, 4, 5, 6, 8). The average total of two dice is 7, so the average faces of the two dice add to 7. The first die averages (1 + 2 + 2 + 3 + 3 + 4)/6 = 2.5, so the second must average 4.5, with face total 6 × 4.5 = 27. Checking the full distribution confirms the faces 1, 3, 4, 5, 6, 8 work.
+  pt:
+    title: Os dados de Sicherman
+    q: |
+      Dois dados estranhos de seis faces, lançados e somados, dão todos os totais de 2 a 12 exatamente com as mesmas probabilidades de dois dados normais. Cada face tem um número inteiro positivo. Um dos dados tem as faces 1, 2, 2, 3, 3, 4.
+
+      Quanto somam as seis faces do outro dado?
+    hint: A média do total de dois dados normais é 7. O que diz isso sobre as médias dos dois dados estranhos?
+    a: |
+      27 (o outro dado é 1, 3, 4, 5, 6, 8). A média do total de dois dados é 7, por isso as médias das faces dos dois dados somam 7. O primeiro dado tem média (1 + 2 + 2 + 3 + 3 + 4)/6 = 2,5, logo o segundo tem de ter média 4,5, ou seja, faces a somar 6 × 4,5 = 27. Verificando a distribuição toda, as faces 1, 3, 4, 5, 6, 8 funcionam.

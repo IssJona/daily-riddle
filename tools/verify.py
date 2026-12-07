@@ -150,6 +150,156 @@ def magic_center():
 def kings():  # 16 via 2x2 block argument; brute check of pattern validity
     return 16
 
+# --- batch 3 (days 61-90) helpers ---
+def knight_dist(a, b):
+    from collections import deque
+    d = {a: 0}; q = deque([a])
+    while q:
+        x, y = q.popleft()
+        if (x, y) == b: return d[(x, y)]
+        for dx, dy in [(1,2),(2,1),(-1,2),(-2,1),(1,-2),(2,-1),(-1,-2),(-2,-1)]:
+            n = (x+dx, y+dy)
+            if 0 <= n[0] < 8 and 0 <= n[1] < 8 and n not in d: d[n] = d[(x, y)] + 1; q.append(n)
+def soldiers(n):  # BFS: (soldiers left on start bank, boys on start bank, boat side)
+    from collections import deque
+    start = (n, 2, 0); goal = (0, 2, 0); d = {start: 0}; q = deque([start])
+    while q:
+        s, b, side = st = q.popleft()
+        if st == goal: return d[st]
+        sg = -1 if side == 0 else 1
+        for ds, db in ((1, 0), (0, 1), (0, 2)):
+            ns, nb = s + sg*ds, b + sg*db
+            if 0 <= ns <= n and 0 <= nb <= 2:
+                t = (ns, nb, 1 - side)
+                if t not in d: d[t] = d[st] + 1; q.append(t)
+def pocket():
+    den = (1, 2, 5, 10, 20, 50)
+    def ok(ms):
+        s = {0}
+        for c in ms: s |= {x + c for x in s}
+        return all(v in s for v in range(1, 100))
+    return next(k for k in range(1, 12) if any(ok(m) for m in itertools.combinations_with_replacement(den, k)))
+def prefix_pandigital():
+    def rec(s):
+        if len(s) == 10: return int(s)
+        for c in '0123456789':
+            if c not in s and not (not s and c == '0') and int(s + c) % (len(s) + 1) == 0:
+                r = rec(s + c)
+                if r: return r
+    return rec('')
+def selfdesc():
+    def rec(i, ds, tot, w):
+        if i == 10:
+            s = ''.join(map(str, ds))
+            return int(s) if tot == 10 and all(s.count(str(k)) == ds[k] for k in range(10)) else None
+        for x in range(0, 11 - tot):
+            if w + i*x > 10: break
+            r = rec(i + 1, ds + [x], tot + x, w + i*x)
+            if r: return r
+    return rec(0, [], 0, 0)
+def penney(a, b):  # P(b appears before a): iterate on states = last two flips
+    states = ['', 'H', 'T'] + [x + y for x in 'HT' for y in 'HT']; v = {st: 0.0 for st in states}
+    for _ in range(500):
+        v = {st: sum(0.5 * (1.0 if (st + c).endswith(b) else 0.0 if (st + c).endswith(a) else v[(st + c)[-2:]]) for c in 'HT') for st in states}
+    return v['']
+def hats3():
+    sits = [(a, b) for a in (0, 1) for b in (0, 1)]; strats = list(itertools.product((0, 1, 2), repeat=4)); best = 0
+    for s0 in strats:
+        for s1 in strats:
+            for s2 in strats:
+                w = 0
+                for h in itertools.product((0, 1), repeat=3):
+                    gs = [(st[sits.index(tuple(h[j] for j in range(3) if j != i))], h[i]) for i, st in enumerate((s0, s1, s2))]
+                    if any(g != 2 for g, _ in gs) and all(g in (2, x) for g, x in gs): w += 1
+                best = max(best, w)
+    return best / 8
+def princess(n):
+    from collections import deque
+    start = frozenset(range(n)); d = {start: 0}; q = deque([start])
+    while q:
+        s = q.popleft()
+        for c in range(n):
+            r = s - {c}
+            if not r: return d[s] + 1
+            ns = frozenset(x + e for x in r for e in (-1, 1) if 0 <= x + e < n)
+            if ns not in d: d[ns] = d[s] + 1; q.append(ns)
+def guarini():
+    from collections import deque
+    mv = lambda p: [(p[0]+a, p[1]+b) for a, b in [(1,2),(2,1),(-1,2),(-2,1),(1,-2),(2,-1),(-1,-2),(-2,-1)] if 0 <= p[0]+a < 3 and 0 <= p[1]+b < 3]
+    start = (frozenset([(0,0),(0,2)]), frozenset([(2,0),(2,2)])); goal = (start[1], start[0]); d = {start: 0}; q = deque([start])
+    while q:
+        W, B = st = q.popleft()
+        if st == goal: return d[st]
+        for side, S in ((0, W), (1, B)):
+            for p in S:
+                for t in mv(p):
+                    if t in W | B: continue
+                    NS = (S - {p}) | {t}; ns = (NS, B) if side == 0 else (W, NS)
+                    if ns not in d: d[ns] = d[st] + 1; q.append(ns)
+def boarding(n):
+    @lru_cache(None)
+    def f(k):  # k = seats in play (incl. first's and last's); displaced passenger chooses uniformly
+        if k == 2: return F(1, 2)
+        return F(1, k) + sum(f(k - j) for j in range(1, k - 1)) * F(1, k)
+    return float(f(n))
+def outshuffles(n=52):
+    deck = list(range(n)); d = deck[:]; k = 0
+    while True:
+        d = [x for pr in zip(d[:n//2], d[n//2:]) for x in pr]; k += 1
+        if d == deck: return k
+def sicherman():
+    std = Counter(a + b for a in range(1, 7) for b in range(1, 7)); one = [1, 2, 2, 3, 3, 4]
+    [f] = [f for f in itertools.combinations_with_replacement(range(1, 12), 6) if Counter(a + b for a in one for b in f) == std]
+    return sum(f)
+def cube_colourings(k):
+    rx, ry = (2, 3, 1, 0, 4, 5), (0, 1, 4, 5, 3, 2); G = {tuple(range(6))}; fr = [tuple(range(6))]
+    while fr:
+        g = fr.pop()
+        for h in (rx, ry):
+            c = tuple(g[h[i]] for i in range(6))
+            if c not in G: G.add(c); fr.append(c)
+    return len({min(tuple(c[g[i]] for i in range(6)) for g in G) for c in itertools.product(range(k), repeat=6)})
+def hit_exactly(n):
+    p = [F(1)] + [F(0)] * n
+    for m in range(1, n + 1): p[m] = sum(p[m - k] for k in range(1, 7) if m - k >= 0) / 6
+    return float(p[n])
+def rope_up(R=6371000.0):
+    th = bisect(lambda t: 2*R*(math.tan(t) - t) - 1, 1e-6, 0.1)
+    return R * (1/math.cos(th) - 1)
+def corner(a, b):  # minimise a/sin + b/cos numerically
+    return min(a/math.sin(t) + b/math.cos(t) for t in (k*1e-5 for k in range(1, 157080)))
+def tilted(n):
+    pts = {(x, y) for x in range(n) for y in range(n)}; sq = set()
+    for a, b in itertools.combinations(pts, 2):
+        dx, dy = b[0]-a[0], b[1]-a[1]; c = (b[0]-dy, b[1]+dx); d = (a[0]-dy, a[1]+dx)
+        if c in pts and d in pts: sq.add(frozenset((a, b, c, d)))
+    return len(sq)
+def closer_centre(N=200000):
+    h = 1/N; s = 0
+    for i in range(N):
+        x = -0.5 + (i + 0.5)*h; top = -abs(x); bot = max(x*x - 0.25, -0.5)
+        if top > bot: s += (top - bot)*h
+    return 4*s
+def vp(n, p):
+    c, q = 0, p
+    while q <= n: c += n // q; q *= p
+    return c
+def napkin(R):
+    a2 = R*R - 9; N = 100000
+    return sum(pi*(R*R - y*y - a2)*6/N for y in (-3 + (i + .5)*6/N for i in range(N)))
+def first_ace():
+    return sum(k * F(comb(52 - k, 3), comb(52, 4)) for k in range(1, 50))
+def partitions(n):
+    @lru_cache(None)
+    def p(m, k): return 1 if m == 0 else sum(p(m - j, j) for j in range(1, min(m, k) + 1))
+    return p(n, n)
+def cube_right():
+    V = list(itertools.product((0, 1), repeat=3)); r = t = 0
+    for a, b, c in itertools.combinations(V, 3):
+        t += 1; d = lambda p, q: sum((x-y)**2 for x, y in zip(p, q)); s = sorted([d(a, b), d(b, c), d(a, c)])
+        r += s[0] + s[1] == s[2]
+    return r / t
+
 EXPECT = {
  # easy
  'Bat and ball': 0.05, 'Lily pads': 47, 'Snail in a well': next(d for d in range(1,40) if 3*d - 2*(d-1) >= 30),
@@ -216,6 +366,56 @@ EXPECT = {
  'Round trip': 2*60*40/100, 'Half-filled cone': 0.125, 'Hats back': 1,
  'Divisible by seven': sum(1 for n in range(100, 1000) if n % 7 == 0)/900, 'Lottery odds': comb(49, 6),
  'Doubling bacteria': 20*next(k for k in range(100) if 2**k > 10**6),
+ # --- batch 3 (days 61-90) ---
+ # easy
+ 'Three apples': 2, 'Brothers and sisters': next(g + b for g in range(1, 20) for b in range(1, 20) if b == g - 1 and g == 2*(b - 1)),
+ 'Up to the sixth floor': 30/2*5, 'Halving the wallet': 5*2*2, 'Hidden faces': sum(7 - v for v in (1, 2, 3)),
+ 'Head start': 110 - 110*0.9 - 10, 'Twice as old': next(x for x in range(4, 100) if x + 3 == 2*(x - 3)), 'Cats in the corners': 4,
+ 'A hole in the ground': 0, 'Boiling eggs': 6, 'Doubling sequence': 2*17 - 1, 'Exam average': 4*85 - (70 + 80 + 90),
+ 'Floor tiles': (300//50)*(400//50), 'Fruit on the scales': (300 + 350 + 250)/2, 'A day of chimes': 2*sum(range(1, 13)),
+ 'Open book': (85 - 1)//2, 'Quick addition': 1000+40+1000+30+1000+20+1000+10, 'Seven daughters': 8,
+ # medium
+ 'The escalator': (lambda v: 20 + 20*v)(F(32 - 20, 20 - 16)), 'Sunrise walkers': sqrt(4*9), 'Until a boy': 0.5, 'Cutting the cube': 6,
+ 'Palindrome times': sum(1 for h in range(24) for m in range(60) if f'{h:02d}{m:02d}' == f'{h:02d}{m:02d}'[::-1]),
+ 'Digit total': sum(sum(map(int, str(i))) for i in range(1, 101)), 'Drying watermelons': 100*0.01/0.02,
+ 'A random little cube': F(6*9, 27*6), 'Soldiers and boys': soldiers(10), 'Ants on a stick': 100,
+ 'Minutes to noon': next(x for x in range(1, 180) if 180 - x - 48 == 2*x), 'Round table of liars': next(
+     sum(1 for v in c if not v) for c in itertools.product((0, 1), repeat=10) if all((c[i] == 1) == (c[i-1] == 0) for i in range(10))),
+ 'Pole and platform': 10*400/(30 - 10), 'The floating hat': 1/(20/60),
+ 'Four times reversed': next(n for n in range(1000, 10000) if 4*n == int(str(n)[::-1])),
+ 'Two swimmers': next(L for L in range(31, 500) if 3*30 == L + 20), 'Knight\'s journey': knight_dist((0, 0), (7, 7)),
+ 'Always the same': (lambda n: (lambda d: d + int(str(d)[::-1]))(n - int(str(n)[::-1])))(732),
+ 'Two jars': max(F(1, 2)*F(w, w + b) + F(1, 2)*F(50 - w, 100 - w - b) for w in range(51) for b in range(51) if 0 < w + b < 100),
+ 'The fish': (lambda T: 2 + T + 2 + T)(F(3, 1)/(1 - F(1, 2))), 'Counted twice': next(1986 - n*(n+1)//2 for n in range(1, 100) if 0 < 1986 - n*(n+1)//2 <= n),
+ 'Pocket change': pocket(), 'Sharing the bread': (5 - F(8, 3)) * 8 / F(8, 3),
+ # hard
+ 'Camel and bananas': 1000 - (1000 - 1000/5 - 1000/3), "Newton's cows": (lambda g: (70*24 - 24*g + 96*g)/96)(F(30*60 - 70*24, 36)),
+ 'Divisible prefixes': prefix_pandigital(), 'Around the world': 3, 'Self-describing number': selfdesc(),
+ "Penney's game": penney('HHT', 'THH'), "Langford's blocks": max(int(''.join(map(str, s))) for s in set(itertools.permutations([1,1,2,2,3,3,4,4]))
+     if all([j for j, x in enumerate(s) if x == k][1] - [j for j, x in enumerate(s) if x == k][0] == k + 1 for k in (1, 2, 3, 4))),
+ 'Three hats, one team': hats3(), 'Slicing a cheese': sum(comb(5, k) for k in range(4)), 'Hide and seek': princess(5),
+ "Guarini's knights": guarini(), 'Rock-paper-dice': F(sum(a > b for a in (2,2,4,4,9,9) for b in (1,1,6,6,8,8)), 36),
+ 'Weighed in pairs': max(w[-1] for w in itertools.combinations(range(40, 80), 5)
+     if sorted(a + b for a, b in itertools.combinations(w, 2)) == [110,112,113,114,115,116,117,118,120,121]),
+ 'Six to the front': next(n for n in range(6, 10**7, 10) if int('6' + str(n)[:-1]) == 4*n), 'The lost boarding pass': boarding(100),
+ 'Birth-year ages': max(2026 - y for y in range(1900, 2027) if 2026 - y == y % 100), 'Perfect shuffles': outshuffles(), 'Sicherman dice': sicherman(),
+ # invictus
+ 'Rope pulled up': rope_up(), 'Around the corner': corner(1, 8), 'Three-colour cubes': cube_colourings(3), 'Landing on ten': hit_exactly(10),
+ 'Swapped hands': sum(1 for k in range(1000) if 720*k/143 < 720),
+ 'First repeat': sum(math.prod(F(6 - i, 6) for i in range(k)) for k in range(8)),
+ 'Perimeter thirty': sum(1 for a in range(1, 30) for b in range(a, 30) for c in range(b, 30) if a + b + c == 30 and a + b > c),
+ 'Tilted squares': tilted(5), 'Closer to the centre': closer_centre(), 'Last non-zero digit': int(str(factorial(20)).rstrip('0')[-1]),
+ 'Divisors of 360 added': sum(d for d in range(1, 361) if 360 % d == 0),
+ 'Best of seven': sum(F(6, 10)**4 * F(4, 10)**k * comb(3 + k, k) for k in range(4)), 'Zeros in base twelve': min(vp(1000, 2)//2, vp(1000, 3)),
+ 'Napkin ring': napkin(7.3), 'Hypotenuse 65': sum(1 for a in range(1, 65) for b in range(a, 65) if a*a + b*b == 65*65),
+ 'Waiting for an ace': first_ace(), 'Road closed': comb(12, 6) - comb(6, 3)**2,
+ 'The house in the middle': next(x for n in range(51, 500) for x in range(1, n + 1) if x*(x - 1)//2 == n*(n + 1)//2 - x*(x + 1)//2),
+ 'Two overlapping coins': 2*(math.acos(0.5) - 0.5*sqrt(1 - 0.25)), 'Pyramid of six': 6**3/(6*sqrt(2)),
+ 'Adding random numbers': sum(1/factorial(k) for k in range(20)), 'Mississippi': factorial(11)//(factorial(4)**2*factorial(2)),
+ 'An ace in five': 1 - comb(48, 5)/comb(52, 5), 'Not 2, 3 or 5': sum(1 for i in range(1, 1001) if i % 2 and i % 3 and i % 5),
+ 'Bouncing ball': 20 + 2*sum(20*0.75**k for k in range(1, 400)), 'Partitions of ten': partitions(10), 'Cube triangles': cube_right(),
+ 'A square starting 2026': next(n for n in range(1, 10**6) if str(n*n).startswith('2026')), 'A one and a six': F(6, 2) + F(6, 1),
+ 'Two rooks': sum(1 for a, b in itertools.combinations(range(64), 2) if a//8 != b//8 and a % 8 != b % 8),
 }
 
 bad = 0; checked = 0
